@@ -1,0 +1,416 @@
+{
+  "eval_set_id": "eval_set_2",
+  "name": "eval_set_2",
+  "eval_cases": [
+    {
+      "eval_id": "hi",
+      "conversation": [
+        {
+          "invocation_id": "e-40db137d-336b-461c-8c0a-e544aa1b1b2b",
+          "user_content": {
+            "parts": [
+              {
+                "text": "hi"
+              }
+            ],
+            "role": "user"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1777719632.032377
+        },
+        {
+          "invocation_id": "e-31cd8327-d22b-434f-b3ec-bcb8206ae185",
+          "user_content": {
+            "parts": [
+              {
+                "text": "hi"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Hi there! I'm SLAP's shopping assistant — I can help you find great products! What are you shopping for?",
+                "thought_signature": "CvsCAY89a1--RcVl7WgUNPBcnCbWn5wNw--inHrxPFOl92qqbs0ZmhNqV4B7rgHfnJeg6ZMAWh-i75gvYiGM0vo-5n44l_mym3MLzf_JYs4qnIG8ipCVJHkAWCQwSZzH3749zyPELduGigDNGyV0pBjJM2ViPIHnnyjGE4LGWUCw7lWS_P0MtzIH9FuBaSo49X3OGmfH_8QTedpnw6SPRfQoNbQDMosgwparMeojzESkPF9YwNmFnCbNFKkA58rRz5UaZv5TxTegkyJ7ly18mJ6qOLEiaVZe-cmX6qSBDAi04EBP_VR13UTfIBU9a5LYiTZbWlOCdumN5uKFNMaijcciXMV7CMS58G-JyButPkfq-7J_smfqBmEOeXNzrTpl3npH5Qjb7yfSsnKEKhS9g0zxpHalfK92gWu-KnTawcgsfIGswOEEclt6FsdQwo6Lkc3uA7zIN6QDTkVuCmkWeklF6kmEXzwlaMMDfxwAvn2okuJNSgX3-fxkEowefw=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1777719695.079364
+        },
+        {
+          "invocation_id": "e-c3be9625-119f-41cc-ad3b-475ca8cdad5c",
+          "user_content": {
+            "parts": [
+              {
+                "text": "shopping for shoes"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "What kind of shoes are you looking for? Running, casual, or formal?",
+                "thought_signature": "CvMCAY89a1-It8gW8DVo2GeJ_zZzeqzjS0j1ajGktFtBCM-LtVM3jByJwGsroDMpovYmV0c6_c2forMGejvzRbmB7SYVg2mUihos-OGHd_X-LhEGyCcMIzETcvIJ329bCW6Inlxt7FcTIxEovn-lwyzeEEdlNCyovAx6fWluDzLaeTKGTtFlXt2JfDe-3igJFNFVbpjJVZa9BrlDa3OVi8seDdTI9xQfj1RKiTFCd1ozOpZKj27jcdFwWty9ygWlGwja4qxaaI0KbalTFvH0F-a-zZ0UtZZWEada5hwfJTDsrENy2BVZhawFLGWZRswcCPqmNL8rgcXKR5M3bUhT5uTMqhApJJ8Z8GPM7tNyavccoZCU42tPXcP_Qb3fkJJayBNQmlU6gMcN5pR77ZvRYRtVboApGdOWmc5ST4i_-D0mhKZ-kmuU-8zbUQS9MZTlpkR3OoJ3hQ8JcTxMDpoOkL-VIzeJDLAl5bEgl8lVnoTbl0bj-68="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1777719703.553024
+        },
+        {
+          "invocation_id": "e-7ce09d57-5532-406d-9237-3fe3f0ffa714",
+          "user_content": {
+            "parts": [
+              {
+                "text": "running shoes"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Here are some running shoes that might be a good fit for you!\n\n### Budget-friendly Running Shoes\nThese options offer great comfort for your daily runs without breaking the bank.\n<PRODUCT_IDS>[\"SHOE_1\", \"SHOE_5\", \"SHOE_10\", \"SHOE_15\", \"SHOE_20\"]</PRODUCT_IDS>\n\n### Running Shoes for Enhanced Support\nFor those looking for more stability and cushioning, these shoes provide a more supportive experience.\n<PRODUCT_IDS>[\"SHOE_26\", \"SHOE_27\", \"SHOE_28\", \"SHOE_29\", \"SHOE_30\"]</PRODUCT_IDS>\n\nConsider what features are most important for your running style. Would you like to explore more options in a specific price range or from a particular brand?",
+                "thought_signature": "Cvo_AY89a18CmyG_PZXmuM0-pEl_iCq4VSfbHdRx5XtVOv0cWLdkjWcBtk7TTmWZ7ko75kKZ7Z9-bTXOSsnydq-7t7Ov2OA6gQjUXvTP9eYG0hNrtCGTsdjhfCZ3_zznO-InVS_v1O23fFd9Ho3oLj1zwrMIfZfHQDEzTdPJ1EVB0Mffi8fiqUOeCknileCzr5UNnCDSxZ2uek5rKdntH8ArGDOEuViBovrxP9TmaayjqTWHBfzGAHcOtHH6fvBBLk44xxaaYTs7OFCj0esyXcd5qD41rM7DObtjLBapXl9T-m6dlvmHj5XeC0FdP7RT7M_EK2Mn0NAhEoq2-v5Vr_VF8ECeIz9VTTgnmzJc-gI8LflB1F8WPdrFzm6HSYV8ExzfhV22pq0y5M-B2pDKbNaAtTqAz6hnbMN2Rns6P3CyPlsJ9glClU8yTT1PgZGGP6LBTRJgH9jPPdobJvADrWckuWoXbWDJO_CzlxPRsl7b9WLQpmuUx4jIzw44f7O7gcz_oEkgf5saYMOr4zbc0QGfstsnXcbD5psxdXIxPdS9WzIrkSfvGJbId2l9oEWMArQ7p84c7tMM3chNBW1h3V0vAsuzAcv78QCQc4K76hRdW_gwVUEHbx4WYkacv2N-7WNas4_kHQoyz_lN7Y69rDB1ldFdgF_EkD5fnmkgAEY_HFbEt8dp9hlIVQTxMqLVdbDfwrSYeJE6k4YrGBFFb33V3zQeiqK1LzEsk6CrSy9B17Ydq1uXykLXc0Jx74_aQBTyK7PBgv2z4HMhm3zrpwK6H2naPTeyiqzHL27EWz7wkJGl_fd1h0UXZ6tWoe4vZKYrRXZKiQDBH3T4-mCRw1H56bS__JurGeHmNimNuWqZ6k0Cvunge8j7jijThTaD5QMdLKraI79MFbgU88fZYFYtOqC7SSO73dhroQ26FnTnue7GeHKOhkSZp_ZaEInMwGjovXsail6_VYF-sh5czOgWj949CxeQxzmHRj2b34kPKAMz6APfMZpEGmkQRnrOztwS5yvFnvW14ark22BVdhL6YYZqHC1cII2-MeuZf6OW-EKUxYkrlrK7FvPIss2q97uUD4LPnKDtdmNjpBb7DsLY95RBx55E-fyblr14kkkHTzwHvhJg0bjxqR8IWhjEp5xzy3j8R23Qx0LOl9k8iifrMWdT-8eBfpE-vE63UHG7NNaRoRyBNwnaPNfwh2M5eiuowrzEiNVfdznYfOhD4uDyh98URimTyqdh_KbhomDH6ASjTEIU76f-2VUDdBTFP243bdkO4o_ffrTDmS4J1AyIG0WUZiyf53LAtphgZ1fSqAADSsyIHn0aQpPaLaKXWi2SRPcylW5IpsoIf1wCVJp7wKLz9RQyN2z8Jqj-HZaWPwSAOsbK40rapMyHOZOzxjnB8Qtz6s69TwEUKxd0xlfD3EuEaNPlMeq0oz5As6ojUtoGNdGK2RIcpLwQ9JcYinnF1f3ht7UWLyTbQJ8H_3kmT0oVm4xtfJX3W2nvoSmV3cKu5Yiu1c6Z8l_s0J1ICdraky0PqqryALPj5H04D8ZUR9QzXa0roT43zdVUrmNdKb_EYv9FbCJqVPSUranLkq2Mfmeh5JTvm0HAlHAvOVCJKuG3WIYDsOVGew6fL7Rj7dolwrU4V5GwRHHQYbxtt_hSpPrEAH3cFyK_7IWVBkGoeDs_0lxsQECfKmT3pkWHWO-_2ZoER3Ka1Ie3cS79gwzz8byx3HQZR5o8JK3zPMVUzye-9lNeLNsEdHU3qduSX2RL4XCwUBAiMM0bXirQbdUXhIAezduWk6eJZh6ZyMqHkUh1uGWvLCRC4ul-yp1Dbc0MV9Yrd9Cv-kr4AIrUjWkgFv20eqPxdVlc8Iuszo_pf1rNBjB8_qaF3YiidxbsLXVrpZw778JzMbhRR2nNPqXvv9OIPbTHREavTk2m9DRe2_uEbN9InO6DM9gocO-NuhWp4AfMl1S_DEsid1ZiBWwpWUl2ynpbAKDNHXtBLr7Pw4_0lWOjzqu1lELh4EQsd2YwgFA8EayQyAZ-H9g2_4UdoP9x8lml41Am_qfWm7omuuHX2Rm4umJaElIdxhJg7_SHOSN3GwUTGds-5oU_yg1Wy4ZaGuxmKK1X65WAs6a0F1HOlxuwhYssdKgYb4g0zh7HK7Uelf4hYOX-SkT8Gb7-r8LHstpEMGJp-mABI_fTmZn3SjC4z64FwYvPzOh_ighTzhDLNcxKqxCgGXiZPFuTo_evEipWKqVopducJi10KgJyuxEz3REJ46o4bZ_k2araYmeCBpsJ3J_Fefpxbfc9ziavuNuDRRMdbhFZdiBkkdQ90Ml2LgY1bdFtjYKfLna2koq7n95rD5Pke7BJDBsdFG2qJK5ztwL2B3uJpmZoS6qKOxrVUMtrk1P0trZeAxpUmxtIwYhw4u3KBuSGoXUGiW0h1NKcm0c3X8YWoeKxKBu4b2FawzqpxPefxvS14Tk2BzpesBlocnUhqbfXFFG-D22BQKUVhE5yG0jVV7ifMGoqL04IGVnxyzABDQCBU4w_wecbO2d7Of5D3IjLI1Hd1z_zYrA07M_eLSdAqMlJfICy7OVzWdA4ARPa4g_ECf6BdV5M_CdQgy01Ey1Qw0TnoDVK3iIoJfhaXEh559uZWpgdxstcc2Q5dK0al9MFk_tW14CBo3WijiFeMskx1MgfhSJho17H4feT_9dBp_-ftxspmG4KKU63pEQA24v01WK8hgeMxJfH23zs15HU3iU5VcFDnMtMJszdtDejpPqAMZkIOySSyZLKrT3WiCAau-y_vQIacs-cJGBPEodKJqKmEjT3KvPlUmnXg9zvXVBhm3WYLoXWh4IMasOJTeTlB0A6yc5hfwG8_yt76-rYwmAA1OMQHStydQ-yLz4vzlMo6LapPq68sjE7JFeOjs7NsWRL4TMcb7rsKl-F21OeN_lMp7TcvOWySSHU10LvPbWlbCKYsncTvTgJwBmLq3SzXQC7ryUy1Sw5NqzdjdMKPwN_mJ3mX4x7BWq4uyr6YJXTotNCCdJqxljEuQ54cy5Z7uZtXn4hOSONBQ9QYlhRRRv47BNj8Ysn9nhBLJbfZGflemu3p1hFLhIaxvUDKu_QPKnJeqTNTtaCmUyAokcZnqmjxPCIvGRLv9bNI5AQFo2RlaVQc0V37A9Ah9qYqkLAdor9qOHgLpxqE8EvMf8_-y5U__bVXJ2HfVG4JT1kfq-BeCbZ5G_sHl1SCuU35cgxiwUTgN4RoMtBalt_Ps-IGETIwGAbH7akuHUy0lhC8Am1FrLFEGiE3PdyXY7MD3MSnQCtQ4QHj_D1rv6UkyNaGIrIkJynvNPn9DXF8diWZwzH0xg13jiGoBwjFaZkcoUHF2vCm1L86siQ1bgtxhV06svc4nLULOPPdTQj4Y4tlBt2ISZLhpQEa-whSW9UOq5ubfaA-MwXO57kvDzDpjJ6MlLOQxrbwRLu2YmEbRynMHRjl7PfJ7p1krGnzMCAzBtoNhef5rRHGmNZTut9-2xMjWGn4_LVlIV_OxGj8zUMD7HaTwCRMDSXUHPkmxpZ3aqS9x5-i11-eI6-47phAhfQmpBqap6MzhXVZT3wQ5ArFMHKZE-9_wJrweZxKE83CpdNo2-TKUHx9fGnmNlyVbqVBdY0FIHL9ypFHWOWEi2tHCHrG4It4nIvWXw1s_7sqZHv58l4b93cuf13V08HkpVUhU-36GlC_-_62HwoEYqeU2GcopUGKrRSPWj4hUHeXN-W2F335SXTOeroPFRhULUUapdeglqAtHgcltRQTsCgsmSKiYXy5dhkLHL6oN-OtnzaI_qb6pJnnLt1J4SIzFjOaVXf7IHCLp3pTzb_tOKydfe00_b6sszTecmkvaFXsR7kCkI7-KWWyquvX1y7kWFUtfdba0hSlSRgLOesXuzRUibCJ44yZDwl-kY3Zn4qGZWHTKeXMX8DJW3Tv2LnaRe87dZ8V3G_-WICz3AewtOJBuj1Eos4vIfE3z20vdEgmGMA31E8qhL4ulKDjDIMEn1VEzU8Sb7Veb0iY5JRxCrhVfIm6X5_wlQJTQPTIZuHEOoqOTxdGJOdE1TRxc6P11fPp-9leZYw58T11eeA3b8EagjR8XwqS-D0258bZUvUM4CI9cPR521xTCoYfiljFD700-WG4p-E1GMyxDtdybZUtRFkFI4O3wPE5RAk0B3KayzTi6t4RX1IE5mnKs8ejvZFeUDeZpc4cDWzL-fiOcEOyFYdiG_LPE5NoygFmjTGTOzWs18xh8Qf6qMBnbHI6xHWbRj55TO-COOoYq7IUueGxoGbM1YlYwNIxAUvzpiwpqrFnUHfEEpHbRm7lgIJ23gu48hyKVUhhie0O8LkQYsAezN49bazXxbCQ8SIXeaFzQXllHxb8_WcTgwUqrYyBjfhUN1vR3KUM2T2WYsL-LUGhD8nehyICB5pWMVUcuvjusc7rDMfc1vxsTqUXdsXWE84RmXKMekOKWkWnxP6dAtve6TBWEEAfQktAufTrzL13UCXV6ZI8aHnEl96ZVz3TOL7HzPIlmMVgwZ44DWDhQw5s8sBBuyJzcMc-ywlRxja7w6ZSwV3d4F1P7vbUWL-_QszpeJzRO-rBw8lRlTD1-VNyeax7woY0UOBgoGbT7OnVAN29ExcCK-15X0FtE3bFsQV-EdufD1dkwldePEvP1ckuhcwuitso05l53F011Hvo_AQW3Tl0h-fLAXhHrI6xvfa04vDFylikMV6sUAooOcZKBTx38oyd_YyTi76dDtqLR5UYCY2WX-GGOMchVLKmyxeMaStl__uIJ8UVrkOiKbx3j5ZHIb14vNh6Qm1gvGQYbOdXAHiwFDgc81yBT6RTs_QjXIJ8zPltKIhtrGyZnBSkrWoqgaqWw1JRMRlIFpAD_sWSnkVTEsXKqG6r03rKUYditSe4zkLq7AEf6DrUZPVAVvWxLgFKziYQ2X46h9FFkgNTcT71za-MRW23R_Lkj31kH9dwWRshJdFTNGRAm4H-LoRfd_6tdYZfnaweyEh_qwa1GjKADznZqaz3ZnhDiWXavfPXegWbl9tRM0eVfTjXFpzDH2L02uQs0bLd6XFgcEblzuLjEJD_I2zzWgtgSTVRbqIWnA3uSWefkjCdNGauyRMlfYF6zX2YKqI-8WA-YUel0HVlbtx4Y46ps4WpthV8Tcpt6M6tv_tDKOC1ZqapA2a7e1w8RLElHjketvSByB4ERtYCXBNgbWN0j3xxm7rmTxhcd2FyzK0TjEjzmq6EWEanQe2EpQXCmqujq3uOfjz6abk4kujDMKchBbG90Uh2pPSO3ahl75jebBpKX4cMzaRCWaQweeSCnJbeP9wgdXbCjqPz4IvzYygyrCBR7a7hY1P6UYP5lj9pIYH_8kfoiGqZU8P4UvXbqYsFXyhANcwjTscDj8imZ3HwT3eqLho4A_cCyh_9LVJpoKymYxMDzAfTigt0uT_qUq9XEPRK5rNE4jjD3rhzYAvTuuNSx58lc6XsbvlE5HOaDpWQv4Xm2q3p0asRui0Z4af9o85hlwQ8fFFbJeiSyUGpjJUo19WN7IYb1fue3WEcQslxdhriJ4OppFJrZQmpBOB998FjWm_FLGVUjsMAWsCv-RaUaEjwsGqaw7xsx81Ya8lGabZd9gpYSfsTqOslXI1oZMn_UHNTmpaxbasuBq9MC_E6BZjsZprlmnD98SQW7Aa171ng9916dT6ookbY5IChT1WxZxh8Zi7cX_aal_CtpU60ThpPj4WKVLgJRDYYOsO2s48n2rVlTVLqm0t2IZ8PZiEWvSw41EimoJ_nWLjA4uA1CNnaVeDDUpKGBm-pZnWdYNumPC8_29IgP4p4B6TaRIYP-SIyTKS_6gGgF5MkuNzl2Npu73_b7R7PvwvFS3FMLIkOT7VoHUIWeZmyIc64fES1n944eW6JW6XHy2AW9C22Uvbz8OF44O_6avXdJA6qc7vEDrdiOnSKwXKpuFUPlFq8orXzgtgQpHhHif0t7H4r36hsX1NgYiPNj1xma0MXP-FIGPem8R9zvApcaFVfNHDwoEUOjwBduL9Uoama43ntTCErohcb6MvdhwpSpR0MGaB4LC3gaABF8VuAh9OahlznPFnNeW7wVfxhfS0nXLqW52nwwTDFktQRc36B845I8st8iiTWo8bp_i5hMc-C_K8sY_9Ag8abZjervXx2wodK7GQvzoprnGtaCLho6oW7kAEWhvLWh_ke5B7KGwXaR9IwusUJSajAnz9f-fQoTsvMFMRJW_ktCCO7MqwM7ihBQe_4h1RUjbYqB50tDPyGO8Ds4ELbeIKE3VXQM9p7wEvSvDknYoFsKkd2xmfs5GQuTy1ioUj3bvULawB_HsMMgYZoo9TTWLO9OQ97PejFHmGytX-H-1bFwck-o2d_SUxQmZNzpeyEcdzNBuewwXi9GeMs28jvTHiuP0d3D7DbLmXL0bCyZm7EWLbujEPEzVP0OQGxg1jjd84l3Bl5hdRzNRiNIoDfKfG0nDnpKWZhsStbio2_2ATNKxyT9Thrtm0LZtvptO5aylMwNWn6PiUoPwr4ilz7iz3XF0GpQN6n9MWqCHItB16piNuwVVt4Fw8CWNK59hiWUs4zEAno7UJacmdllellGvBTQpI7YAEKGctgpiNGoiXC1H94YF_dGFHH1RN0SWZDbBMSBWu0WGki7khGHFk8k9GOfEsLzcKai04-2sEyqr3OpDkeFZVFSMk34ZAmeiyRWd8zXLYccMCRF27bbfMH538r7VOWuy-n-tEWT8cGcaGml4-Byj98riXcL5dXfCECCoh5b5r59oWwTpFdcx6ZVbfpTw1Kg2sL1sDretOK-KKScNeVEcelDYvkJKeGCdZG41TvUliIe7QYMRmUzWjVZ5ydGkfqm_Im6VW-DGNU0qXmIL2fKFHpS16woLra0ynVOaEEVnyHVA14awrScrc7Hgk1Sfu-0XtFZi7H768DKewObvtz3YeG6aCq2fS6Hh0Z4OzB3g1yKZ66oh30dvqkPD7zSIj3GJ6IbEkbtq8U1SN3Gwn__H_tr_VFDHweXbVZ04qj4UMFItLuw3Qcvi2oZXr7X_uBfzlFrIHy8wBB6WWiJRjc9Vlfkmq081cipIC4NhXjBdMpctSene1C83fHGvFDL9reg0yIhnX698Wjs1VxUJMyOAl8tenDkVbImwg9ztm3dQKjr6ZmvP_mF36uPT5_jxOGEe0qmHs98cCISM3EaLRZpZ5jDBNgC2T1_sC5sksWCjMUdER79PXt7M4lCNaYtneI8dub-m4lZubKcExTSiR1X-h5axPUA8vp7ON7DuJlofxboqpfNCvh9S8RwHzF4I2oz7KtQ5DOwN0OryAN8L1rL4q2UM5cpzFLenh4Bcks6Ncf0Y-BTsPWnsVKSFIfd9ISgGqGZdahFUz6o3vwGfklBJCu74-qo_AjcTFaXkUJGTQsAqgQbb8wDZmJYd2vC5bTP5Z45WDKyY4D3jAt6PdV8Gn_PN9gh37oJ44eRK5_7HwHHXa6eWPRcWXd_el6XUGMD9L44UkjlQa3GIJSwe3QkT4UnPAVbH08LleXESf2CrdNqQflk4EFYAwyjEBBbmMTdiqcHWMDRFuEjBZoCISwRsT3BnyAopRCLQy_pF1PmNQfRPFMYSzlx9Gfkt6Q6XO3WDlM2yG9koqzMzG7CPI8V3CVTqCjJrVslG8M3G0On0sJl2Si816SzII8YeifiJ1SmpwscfpHinYvOn1RVerM-Lm9Ev1xc84A9XxWQ93C-wjtd15R5giQ2E7Khr-PVgN2lcmhqS-Q-5n25bgQ3WPdqlyatJFgxMGAsVoiguNaNFBwGJERRNdpAkENjHThkq4E2Gr3tIM4HT6tm0C303gwOM7dftFDmqTEdA3knmqSL4s78IRcTHbGOJSPNC9MBfXLLmcLzJ7Jg6V9bnHCobG_vbObM5jGVq5jrwxQVnPWhsqTTgMAzrDNu1LdfOP0_HotEzhsgbAZmnczhdqjuDOWVjHt97jLPdwRDgSq9SDNiYTYUc__RxeXaKWHG7g5ZSfs8fwQF5kFEX7NZtygduOYQu91_Lmq1LUoW2FOpWT2PiKpJL8QgL_gO7Vgs9tCREZxK0kUbNeET0V-63RNqTgir6WH5nfrlpT1BVRfN9m8dOYgigms8oGUHbeBdUj_2e-w_hrZwRgzUZyROuH9cnrKDd6O0LPC3KeBaipWcGMSSwDQLuy9USbgTaiPDThlZemzrQbzDtRAFruUqKylFtZHxqzXR3QmQ8x0ZkKQfiz4iRZikivGgw0TJmc_mNFIGn2qllwD5iDK3LPeDuiBOMPfXSxXzcRqR0hLifM1zWEbtdvcNKIXdpv4grvXd1b9pBn0MmLwzE4TSuMSkfHQ_qXarZR3zpGduXidvwqIq_qWcL-g1QSoncHkc4Ik-elU4UQHKX3QY-ck7WQLI-NN4XrPhMa4S7hX_j_YgweTsHzUYSSC2pOO_M5iOT7erDIC1WhWMj3YgS4-mohxUC5U_YdmsrKW3l53ea12ZfASxK8soQx4M0LzbeLGs-u4eJtF_sIa2zmj-gGauAFpvbmJYTXFYE-2T6tYJDkb-Psz21WT2e9mwbUayD5PaKq9IeJpKD6_ODNSjtADziayPLAUPsuuxS6r5otLIPlfWkrmORSPdPKv-JLC37FY3Y3gNpxKXFlhSDStgAI_NxxjWV5R8gor44KXQN34qR0NXGzY_bMl2GA05QtFktdZ0dpl42zwJMAO9HJ1ucx-MRMQDfmkdBTLTkYebM70_A5rFQaSFw02SmDAYxeBv6NhDUPY6AxyeE5nLOoUNT3_yRS4ROQKaKPgMRnLuHdHVnL8cmRYmRdHtnVRIjWuaO1ll18nNuY27apbOWnEleoInN0v6fheOgKjrrFBlLZfvfLo9oVusgtmfgw8XCYD56INVt7TpF5KOwUgzDgUqRzXO2H6otJiFK20JGJzSEt3_Hl4bNiWq073Ss_8JvAoO0nTI6AuFMT8-8Z5O0oVNaKNpOgQmDngcae5JLb6YIFgjd0ItuDHMF3zvJWFioeliq-WXMtEMaq3R0qkbhddcaCawff5SxtZQSTiVt4BdMfmUtFJ8q8tUhJY4nwi5m8cyQOkDn3KIBE9OBOnVGbDsQiw3e5eJNLkLcRA2IKt_GMqRE4meuhuhs-br2s5sAjdCWP2IqhTS8RxhHbX7CBAAUADUo-Yt0rkgW7RPvvcPZot2N-uGkR-k663NHAOY_9I9kYS0Y_eW_AJKu12uyPDX-bipSJGA9IYWqsniOSJfwUrU6NYmT8M8BMuOSGHGwb2dwiwG-nDpKAa0UmbK-OZfQkl0-LzKO9BtHD7abxOR8vyRfcoIQso9QaB04EseHaMpjZkABA2LtVOt6QHHR5olCqMBSmgnpE9fuZtJlhtOKMqaA05MhCud7clC6zZf7lb2qEGzAnSOAHgaB0Xya2_p_uT2F6KILKzy-ojhR2tvZdliv367kyC9KTooPniJGw1g4j8s8nlyTFFBT0NGu0awpOZVbf4l89UxJS0OAvc94KhM4YZ3cNBiK4ds9Keqo6QXxKpQB0LCG6eqcRtIgNGaQS4zdyXciR1X36B0etHx6JS0RDvFZGK6Hy5ycyvwP1TcNqOZHD5-E4ahX2JNltmLw9o_TYPCmFzLDhCjzvUTgZRNGqCRz_r4jItCgyul496hJPBDqIBhL7nafxREH0UPn8ERAyCbOVCGcV7oV_A3B_ovcKzNvzplFz6AOjCXk8d_EvLM-9jaC8b2eWEvJAE_KqxePoX-r406FZqfMi36B3NQED6vYQ30xxS3KmlC3ZdciwIq5UvRwyKXk1UnsoIlyOzhrKo11v4KhOJo7lvIqifmGBN9iEgCKExh-GTPBRyRhSKUvMTEhF3yDJSfTAZwiWBcVE8tAlFKw-wp_VQUrCyNDn6rI97QQC93r067A0IUdDHSiPWtXdobwmDDe2_eAbRarZ0R_vgzcce-DitD1ZcXN7iE3YMWDAU4-tSThZRShzgtrn40578OOrfNkTLhQ-xvhcaxQ971yQZvy3SjP1-CBUVwUbD9W06u9S1-KV6-8FPD323fuDiqG5UPeO5pgFI7d1OIohad9XP4LdNIu8azFpMR9aI65NiYoeSpLoLazpszxCLvEu3LdXhEmm1Yt64fe29a2Pk5PZ4sIgmfBvkQ4rteb40uETJ7FF4ISFUyAQb_tNBBRLdrcSfqQ4GG67WPx81j6ez2AkNNAoQ8Y1AFhhjaE76Xu5VdMtqtBoxK-6NIM5I_N6fAg1OOxqfnH0mWk65KaOof4IqSKNRXjAAUnGNsKiErBuDFA1Jsit3XNuWlBlTxpzvYbqLPujgSMcXu2qt-U3TSjprfpRYDWB6cNf6-EM4sAecK71zZo2wRb_lYUyp-U0PP-uRm6_pzNuCLQSLsvYAaXPygE-1OIuuVr725GK0cTwqtyGiB-rlYNZK6WpK7jkkbKK9ynVKTTgqvPI3Kg3Dgqsm-mYx1Xe2xTtYvLKH4XEUsSiZCWiApOUF34KK8HNXiKwOpbZdgHxFGPGRew_tYNhcAeXJ7Oy6CePW7Qr5HnIpiSDqTFuaUKCi1VlZ7Bs_neW_O76e6D-ATZopJB9pdbcCJsq604NJw6YSbQzXSLTR4KEChoEu7603cuWIuNrRoukk9JxdxqGSFgW87nTWPgMIBlcclEi_ualbvC9v0NeI4n5TVv3f0608GVabkcGPYe7idhjmbdZYqLcI1VtwRBqh08Zo8zVVS3nv_hqKMMG640wyfaBRLAbs4XntiAT34QuOLf6NM1up629p2uruvNEWpnzBRtjz_NW7SkNK5Edccd04TRVVPvvmGo2FMznH9Wq3rVa1T5kO3XsBqUHNdDOHyZbU5lio8Tg7MxS-w2nxoiJzt-PRD4="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "session_orchestrator",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-3b24fa19-6480-4f67-930e-0b221d4f8aaa",
+                        "args": {
+                          "agent_name": "discovery_specialist_agent"
+                        },
+                        "name": "transfer_to_agent"
+                      },
+                      "thought_signature": "Cu8CAY89a18FpkFUKPfzWaWCVD7EVhmQc4v-QA4NYELatEDDpEai1Novt3aH9uUrUEGV2Q3q0CVb46d5U6Z-C1K7mv-tkW-PFqmcsq9Buhu2gg8ohUo16okeFsZchceHaMT-klPf5g2Id1bgjVNTWPeSs-XYTRAJp4Hjl3cUPjoywejlvzP8713TBRggpmfi65cty82qwcQFtkuveSypCcW91WMd2YGG1auaKvgdBjUqVIDQPKuM1WgudADleR0Nd7wvgSkMJ4xmVjuEA4KYQOoyxX2y2bYvcnBWLPqk5FmVO6QPTUfQU5yd26k1JTV9aY8-tmd0On1ZADnwD1DwhV6EKyxedAvEIzLNKWjcZFp8kafoVRdO7uKsRkAnMxn569viaVo5y7s9eLWZLiproUzrU8fZlzo4Wzp76OYcdFCXAzKFMrA_42Sth8uMQtjURsOMAbSR8KFidufviCfHGt6uM10ZLvEUHKmnqffh03vAOA=="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "session_orchestrator",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-3b24fa19-6480-4f67-930e-0b221d4f8aaa",
+                        "name": "transfer_to_agent",
+                        "response": {
+                          "result": null
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-be40c9b4-8bf1-4f9c-b664-3bc726e6dfec",
+                        "args": {
+                          "skip_same_group": true,
+                          "top_n": 25,
+                          "queries": [
+                            "running shoes",
+                            "men's running shoes",
+                            "lightweight running shoes",
+                            "cushioned running shoes",
+                            "sports shoes men",
+                            "training shoes"
+                          ],
+                          "primary_query": "running shoes",
+                          "max_price": 10000,
+                          "min_price": 4000
+                        },
+                        "name": "search_products"
+                      },
+                      "thought_signature": "CpQHAY89a1_vDIze08Da7c-HxAepxp12Vec8X7XY8kwAoCwihe16Q2ND6TyJifFJF6vBm4GGVFzhAOSdK4d79UXpaT_1HmCT2EwuhDbbMnt-l_eCxko7EuXY7Y_EYmXBzDuJzj7mtdCvs3bj8otKSZkKr_MRcnLrgPJSoKDqsiaHeMeX2Hfclsq8n2cn-c3JEWIAj-4rmi10Vl0mkhrCwiBlj_3sdtV0jW_dV-8Pa5DCoHICfYTBq2HsqYJtnVRfyMlhFWSyVtLZNDjMHo7876BRg9VfkmDgjj9qhLAj6PTRVBS5uAPeWDrkVGfvUQCfLMzzZ9r6Y4POkHnSB_klyil83chsnt8sd_DzHI6c03b-39tpCRQJHDX7HfYUOphAYsTkBNgxZDbORxtUQn-JmB0-MPS4tkUfvf6dCueX02C9RCO_JB2wKLD9OQLMmFVEsmRVAZUVaH5mqz_qCV42QozlM25dBuoKuuJIgOFcDHnsmY6BlKBLh-O_okVPuuekwrtzOyckgubzalMqe6Julv7iRcsv-kFw6POGpW63hGsRO5GAgs-pw-8vLKGYAGXuY-i--W6j2R9WcqD2arClGUhT65szKX2D61WP4307e5uEsgsSXta_h0WfoTPammQhGbfnYBZngzLR2Di2hWFtYZfr3M-vRmteNtbcP4iEmxrly6EI2FOp-Efu4Q3W6K4JoSlLNLbP_LD-CUduVNuKzFSkbX3lTh5Y6kyISi4YEyybh25IzidEco5hrcv-Ife3jsaIYVIP3PjAmViSI66khoIzdovGg7Nxs7WWzqe6F6vC-6eAaBqnVxkMt7cvH50sTF2M6PNujnYz0WW_aYHDJKhoS9VwvXxVjrSjNf_dwnFmb_TICLacrR0adcU7JCcDUjSgWQvyWVdeNrRkzZ5KRQzFfbZR_mWPJkKdT1cNv-H8r4YbipwEpeuPDQIPHcXXq4OrDwtsBbmKNknF22NlcEpzme2HlSYe7em6A6C_EId9st8gHCSJlxWQ3CHdEylcfA_fn-IIcwRPiozq6Sj4Psz_P5pj7rWmfZjI_5oR6I0kH_6s64V61HUJsfKjUBfR5orLzzFzWJRU5VfrNQd-XZdQuplSUgtxrgqVIBBfXzTgI8f2xr4hgyxjiH5cf4rwdYPYmxf1Zd3SgOkFTODpmXwy5VlKl4sTgRlIFBwULcbwvOyqIuMSjzGrR2Y7nlsaQH0ghjE47g=="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-be40c9b4-8bf1-4f9c-b664-3bc726e6dfec",
+                        "name": "search_products",
+                        "response": {
+                          "text": "[DiscoverySpecialist] `search_products_tool` tool returned result: {\"primary_query\": \"running shoes\", \"status\": \"success\", \"products\": \"product_id,listing_id,product_title,product_price,product_description,vertical,average_rating,rating_count\\nSHOE_1,LSTTSHOE_1,Comfortable Shoe Model 1,1100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,5\\nSHOE_2,LSTTSHOE_2,Comfortable Shoe Model 2,1200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,10\\nSHOE_3,LSTTSHOE_3,Comfortable Shoe Model 3,1300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,15\\nSHOE_4,LSTTSHOE_4,Comfortable Shoe Model 4,1400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,20\\nSHOE_5,LSTTSHOE_5,Comfortable Shoe Model 5,1500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,25\\nSHOE_6,LSTTSHOE_6,Comfortable Shoe Model 6,1600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,30\\nSHOE_7,LSTTSHOE_7,Comfortable Shoe Model 7,1700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,35\\nSHOE_8,LSTTSHOE_8,Comfortable Shoe Model 8,1800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,40\\nSHOE_9,LSTTSHOE_9,Comfortable Shoe Model 9,1900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,45\\nSHOE_10,LSTTSHOE_10,Comfortable Shoe Model 10,2000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,50\\nSHOE_11,LSTTSHOE_11,Comfortable Shoe Model 11,2100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,55\\nSHOE_12,LSTTSHOE_12,Comfortable Shoe Model 12,2200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,60\\nSHOE_13,LSTTSHOE_13,Comfortable Shoe Model 13,2300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,65\\nSHOE_14,LSTTSHOE_14,Comfortable Shoe Model 14,2400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,70\\nSHOE_15,LSTTSHOE_15,Comfortable Shoe Model 15,2500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,75\\nSHOE_16,LSTTSHOE_16,Comfortable Shoe Model 16,2600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,80\\nSHOE_17,LSTTSHOE_17,Comfortable Shoe Model 17,2700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,85\\nSHOE_18,LSTTSHOE_18,Comfortable Shoe Model 18,2800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,90\\nSHOE_19,LSTTSHOE_19,Comfortable Shoe Model 19,2900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,95\\nSHOE_20,LSTTSHOE_20,Comfortable Shoe Model 20,3000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,100\\nSHOE_21,LSTTSHOE_21,Comfortable Shoe Model 21,3100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,105\\nSHOE_22,LSTTSHOE_22,Comfortable Shoe Model 22,3200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,110\\nSHOE_23,LSTTSHOE_23,Comfortable Shoe Model 23,3300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,115\\nSHOE_24,LSTTSHOE_24,Comfortable Shoe Model 24,3400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,120\\nSHOE_25,LSTTSHOE_25,Comfortable Shoe Model 25,3500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,125\\nSHOE_26,LSTTSHOE_26,Comfortable Shoe Model 26,3600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,130\\nSHOE_27,LSTTSHOE_27,Comfortable Shoe Model 27,3700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,135\\nSHOE_28,LSTTSHOE_28,Comfortable Shoe Model 28,3800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,140\\nSHOE_29,LSTTSHOE_29,Comfortable Shoe Model 29,3900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,145\\nSHOE_30,LSTTSHOE_30,Comfortable Shoe Model 30,4000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,150\\n\"}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1777719709.423828
+        },
+        {
+          "invocation_id": "e-c0c31bf2-2e7f-48da-bb05-b044fb835e95",
+          "user_content": {
+            "parts": [
+              {
+                "text": "delivery details for SHOE_29"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "To provide delivery details for SHOE_29, I'll need your pincode. Could you please provide it?",
+                "thought_signature": "CqcDAY89a18Lr-39rMtznMVl2qL8m-VZoBX8s1GSR8xmo4OwVLEUxn6fZGUXDEMsZYDUyMvJVgwBdIhIjjXcRdbhBKqpwn2_gO_2CgqFxTM_jTp_MkKFOvlfodTDp_pqTEZ1Tk0GaebJdNDFgNthjU2xOnjSALzsCbvM0dHahiDw6fEpUhiBf3gIJFPJllz0d-uifUM-EUam0H6kb3RuLoAytgi3sC6Iwp4cAeTWZeFyrJNEgRmvU7TLV485-GJb4vlxdosahtSOYNX5RGQOHrdmz7uIFdG35wRXpZnf_2Q2uOtPC2XA-PMC6zYhgIVcvSNy7HcCIJCcGz9mVzEfA080pi5A2Gjho2XAtQXwm_AEkfe7Fm3YiJkvVeIhX_7zFnDTBpaWtHjWDJnh3AF_bwnAKo0EOd16BUnHiGTDb2heSznI57JpL_KdBM3nbbWi46xXNiLDy__KJ_77zXmGHwOLWlwDcsA3BIJjngvJtpbNxs4UrZkq19fmGthUalaQ9gb21NF0SAMeUcG6ya0QLU6wVGn8Wb-rtE0suyU41bnCfAge7y8hN5Pl"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-83b1e27b-da5f-4c2f-b112-d91b73051bef",
+                        "args": {
+                          "agent_name": "product_details_agent"
+                        },
+                        "name": "transfer_to_agent"
+                      },
+                      "thought_signature": "Cv8BAY89a18VHncy2hFo2jQen5eGFiDJYykYstPw6LekGe3JyLDAPQCihUFBvQw4kbjpH5N99OyM0p1OAUI0XDiUERkyE4GyS1xbFG5Lh5QHk82LL3P9O9owpeNF8SfpTYTiN1-OMOOeDdpeJZe_HADdbTBFAtXBov03BJYJv6Vf_498cAb3l-x1cFSV7JvHHyHrPMk9XZQX_18IsKuIMrlx5TPypVDpbr_lJrCN6va73Eq-mrq_KQJFhwEeEEVEsBOqWIdzJ1eQKoR8vPk5Isma1qtdeML9VpCBkARqtaLQ4MntKU6DJ-Ty_a8oJVMMHDSv5j9EtDfAvJeEXuDXGKiI"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-83b1e27b-da5f-4c2f-b112-d91b73051bef",
+                        "name": "transfer_to_agent",
+                        "response": {
+                          "result": null
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1777719755.822298
+        },
+        {
+          "invocation_id": "e-6e653c31-a549-49c2-9f18-833ab7e5f54b",
+          "user_content": {
+            "parts": [
+              {
+                "text": "pincode is 560043"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Your SHOE_29 can be delivered by Tomorrow, by 8 PM. For the fastest delivery, it can arrive Today, by 11 PM (Express), with no shipping charges.\n\n<PRODUCT_IDS>[\"SHOE_29\"]</PRODUCT_IDS>\nIs there anything else I can help you with regarding this product?"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "product_details_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-792245f2-1e1c-4be2-ad27-7e7c7c609db4",
+                        "args": {
+                          "product_id": "SHOE_29",
+                          "pincode": "560043",
+                          "intent": "delivery_sla"
+                        },
+                        "name": "get_location_based_details"
+                      },
+                      "thought_signature": "CoQCAY89a1_xdPVoPIyDk5oZGr7fXTbhQEeaoLUWgBexBauzFKF16NeSTQKVZkLf2LJ_7HiUz_gzDIzJjD7EpJlFjlLuBQe2EmfowlG3NZWg2KoyKUPtaC5EBCaamyHJuUqG8e-39TzcMrDc8g6lgpDI3yhht68c490TgkLSBm0W_0Wc2I3bVixH6PHLHldCFS-aXt_APCH4UzJ-8bISnXWUqLs-ACQNTev7tGdOgoy6k3uoAuSaAyOri2-RdjMVL5wpE1kIgGrbpMHZQaeW88Tf9-wBh_gXOezTaEdSusrSoyZXbFPxm5h2P_a9Nowoek9_c9pq7Pyl99cI-rhcDML-f33zUoE="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "product_details_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-792245f2-1e1c-4be2-ad27-7e7c7c609db4",
+                        "name": "get_location_based_details",
+                        "response": {
+                          "status": "success",
+                          "message": "Information retrieved successfully",
+                          "listing_id": "LST_SHOE_29",
+                          "data": {
+                            "delivery_date": "Tomorrow, by 8 PM",
+                            "shipping_charges": 0,
+                            "fastest_delivery_date": "Today, by 11 PM (Express)"
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1777719767.215779
+        },
+        {
+          "invocation_id": "e-8a3eed21-7a8c-4e6b-ae88-10f367ba0c02",
+          "user_content": {
+            "parts": [
+              {
+                "text": "shopping for cotton shirts"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Here are some cotton shirts to consider!\n\n### Casual Cotton Shirts\nComfortable and stylish options perfect for everyday wear.\n<PRODUCT_IDS>[\"SHTFNWGVTZUQVZEM\", \"SHTHEDC3Y2K85RDP\", \"SHTHHEDJHXFP5ZPW\", \"SHTHG76ZG8BMHGHU\", \"SHTGTDUFAAYHQGFT\"]</PRODUCT_IDS>\n\n### Formal Cotton Shirts\nSmart and sophisticated choices for your formal and semi-formal occasions.\n<PRODUCT_IDS>[\"SHTHCJW2HZBUJFND\", \"SHTGUXEUHGCXFUKE\", \"SHTH2HEQSQREVJBH\", \"SHTGZF49THPXZBFW\", \"SHTFDFTFGGAHWTUS\"]</PRODUCT_IDS>\n\nLooking for a specific style or color, or perhaps a different price range?",
+                "thought_signature": "CtgeAY89a182VwgYYN4tY4nFz39MuVgcuG4TxuSX46MuIiSd2mpD-Eo3VIz1kad6aFv2dr6hDYBKF3e1c8qdUBCEj51ycBd0AZ75pokacBo6RcN_HwTLVBzJxbXmBJGjSKFcOgHHRIM64fL-rm71KWY-UTi2s0pTD1elFLPCLN9_MMEDgej7CAZt-PpeAvtK11igNWCpW9p0mhjlxVm__aMlPPya9D_dEViOQLThw6WeyHS6QrC8fu_O5R93o6q4qfpjAaK_JCEvdSmrZ4_F3OA87tmdxqS4gzRSl0LEaAtOAPmTJNBuGwbPBoVALZEl6f_JaoazDFgTGdRLV_Rk0Xdo2TncxZ29PBJE_VAPPyIqOx3G_sq5TwOhXE4j0zCgOxuxF_ov0UXgMJouwhpdhoPW8TgYcrCNK_zAu4LQOkaV-WuBFlrHBZ6EUwZTtp_uC71DoIVbeDxU8CTlDQCVIgxNwYqpy2LeK_hOI_E32IG0OszXOvg9-1h1THzszuZokMkj_kMb0N9iz85Hg4VaM2xYwDeINkX_Et4tBwg7ITkCJYbDlFQhb784zirrhaE8ZTYlOecQ8yhmCYj_t4TzF8JTXIbsU79W1D3MebtuxGB8WFZJs605K3Bg0YL0WMPdMaS8AQsSnB6TxkHt6y4eUDMYQRwANRbLzIv66KjM60K6UPRAZ_ymdPhTOO4LIwIFMpeAuDGu-61rnp-8I36qr1a6A9dJOBTLK763cgLYRueXqqbtxULuOfH2cpd2TJcW8amhzyzGa6IYHpkinsidUuu01S1MM1HmEwmbKZ4F-2qhr0whY0V7FmtdNUNaFvL_7u_veDPiABf_BJdM5xYY4HK-PbaCLcLUZOxpZ7H7Cvx_qIBDEVpeB10J6BKn4bXZs54pKIPvV5-WXdke57lOY9JSulqu1uJRO2HTv9lDGULQNEwbaTKWPuTCJs0na3LG2aGUPtVE8prrxOTDGRpuF_7gRSX1NtcHiDVR58-ZD1bwNX3oytqTBiD08CKf39o5P2v7H_-A4ht0cHKDX4F6pw_Glz4scgUMLhVLqP9KOie8C742ZVNgUr3n1dxPzMVcx-dR9Xa_OV55U_1h-uK5ycLQnix9XMPFXRH-xSJrkUYd_TwuRM6Ej8XjM_2YaereNwXswiDSgwUJG2yR7uQpuKZlScjd3bNRTvwS6rWvKx2VyFzrdeUlAE13R5nCswBpKrBz9EAearIjDgtiL1ez0ZFZ9-JNZfyQmX3FqX-b01XOflAHM8mVf_Gg4Htjb5vCz_6UkEwRL8E3Ow5ZyQy39qaYqlb4GwHq9dS7cPj2ptSm99TgPKbw-jMwL9XzI6TiF_eCsvxtZe04VHWsaATDFKMO6npKTVibPz_sVIxnic-He1yNFS7pPmO3CC2JrBExROx1s_BPndv4ukSyLfeYR7ks-xXhvKWiuwyP4CojG10Fkoqdlt1REWK2Bw3I1mWoUqXIlh_sLT5Ku1OIVUyJGRUpTB4YgYmzaBWR20amJZ-mRkLkzM1Jdx0Ubzw7CTg-IwXb7JFlcsOFOgcIb16e0Hy4Vd_mJLRpsFCK-AoKhPYKhKjgGBdVfetCu_hqgBM4c7gxh1v1xxrP55fPFJTaCeTO6a4Mfn9v235fK70fDeQkfU99aXk4_W1bZXkqxxdEdzjO2d3M4eDVkorZA3bBi4wqZwvF7h82UJqHrI2bLV_E8I5cRgJ-8wKF_veUR3TL6UPtQ9vwvyROBpbDHp9BZ59Lbply-Igcugv8XVpzEn_tiF0U14zzaj467DgvoRwxNE5PkJdjG0umoQ3CF1nV27AloWIVO2BP7kfqKfJgtIC1002kvSZBr35YO8ui2Zrin7L1lcTRkHsqUtNo_EYIfDdhWCOWLV38hw_JRgxp2rUQIGKJek0u7rpy7RQtu0-DHsHNo2EjxjZPCuyK2Xu1nBexnnjCCDpbfsweI3C9quVVJS4rjItp7RftARuR6CMMfUI9tcqxM9xDefYKYvgJrE4bnROJzEzKemaCkWVJENJphuFH1V3hzzFxeWsXcqj1lnF9A8y0oZ-i2VBu9qTsLzJLxXWODmWDWy9UCGzQW1QT47nPODhG9D1sNuZjYSGKP5KW9pJC9p7LIzK4ePGuZaI99Rq9laWNI0cxwsfRTbIkQXNqg1KAEny6sQpq_xarCCh2_iD_EgLDdfHw6DQP44ZEDqaGNtQ0CTnmbMkUY0ewapJ6e04B3bMUasak-Qi2VKYEC2WNhlKaRVlMMd4pUjHjsT4qYbt5QrD_DchF-VTYXlx4gFSbPAsU5OK_93UYPFG8USS8y6DLlCrYX7cY6_fvE2dLyR0VOLl-01xdO-zFtaEo9EHwYO6-z_w4BqWZzgEaoQHs9yIgt_O83WQweh7mpwgGEgvmg5bHSqX8k4DONJtymEpILiQBqNE4vQOcmu69N5R9Ja3gtSbbhG9nANlXK3Ijvg3cliGmJhgN6ZF2PtNIZfPm_ia0SRccvL8IWMbWBLxfDpjw6c8rQ2HjLJ5AwZO5tTpe3INnIpuvyg4xG0b5qXlxPsHo_DtOTzbgoP1S1Hb80soKtb1GH1SIAK4y9s_MaFng3urE3MSw2aeR1A8TbpRdkYS2RvgRTlvh-OfVMAS_P1IP7PktNB8ZPyMyi860YKKtwVxXcTkdtn-q9Y33ZmUhOuR8QLgbixQJfIfdQxE8bMNKhNJ-DbM1_WNbqaNlwfqqxGME_PoQokOHJw3h2scydW6h98OvErYYKkdFfaRaag-CQdQzmL-TcTHHdUzNPY5uaPlPwwivjHvUCEiMlH4m3NKsw9eXQMGDT2hnY3hQcriIR6HtmLv1iTPRDL46Z7B4Jq4HgyereGrBFDDon290C5fIyu_k6Y6-3NIVb3XLWa0OqAC5PAbVDadXXXHwnUeKuousqOcWBEbL3E7Jk74vNORWaxvVtt82f7SJTHPMee_QNffoFbY7MRhQZomssoopoEXLXxvOJ5UDoF4fWT1VGwBSgE4n08dUCI6kfiAxWncjG0WP5HYYZulEnEhxc8HPjlbF7kSwHMpg_qhfqQhzBTnnd59IqHluLjD5qFPrTlNyYoy3-ndToKSithmv71MltZDAWSfBR6NuNBQ7bfWN5qngW6DVLlb9L0FheHEJmG_EeLWRz8Y-NHiVSzMZbxEKmig2sWnmIX3CBbYq_BzpOfouHgnCjf7jpxo6pSkV6ERzp6aKhigLpN6_uaFVtDq6G27O_01s0qAyn_vvx33ECaCDOyEkzkXbdEVfu2rPDt1t4JthPZZCZvdm4QeQRP1l_kfX4QrTb2z993J8JvqYMWi7VBl6rw9RA5Mc0qItkEiIWgEVTgFfdWwY3oUjJoBzErTbFFT_Hbb7dLfReV8O74rV_Iy-McVSAdkbGbU3KNpC5ftYqHNx4oPF1LItHIGFU5AHXMiAhQfonKLqnLAXHSXCpApewYKWw_SY2tQa3epqXsw2iVsMNLS39y-9SLX-DZDbBWT0LB08oeR8Ssca8bTeRpVIqkaUtgpY8OPG1LRxiYl8QpXKep0rmpRxNUeApuOxFMd_vbn_VFhGNg8hmWMG80eUNNOS1ZKtl5oCAcNC-Jf4jpM20ASRF-vrEt8Oinl7xOras-UIlNA0yx5rfO6l_Qbt8K8B5b1rbqYnAvtJAFvim_f16hTwUSnt3uH8579_0lXRahAjt8fuUgawUW-sSdlWJeQz1CONVUzwWXIpMdEFv4Ai0W6jkJH7LsVqATZSCxRVupmfxZEyK_3EjVAtAr91KLddAs0xntbKGAoJWNFs-HkHQLZ6I3pF3Nj8dGwXSMsJCl1LoCoPYhMGwXh4CZ8c70hUidZR_0m_kS7OK4QpydqxXMHtPu4K4gHDa_4VM1S0OeAG3b4gilJ-3TRyvU8zJkg0lTRmYv-kEIrrNo0NJkwnuvIqgkW3MunZqk6j4-8HeFL-YJT_yUV-bkMkR4ek4lyk6ts0R4qqudN_hiik1R5Zyv-31vbzDjYjGJ3jj1NKJ2-fs7lRFSeSJyfcptKkkX9aRxRR-M9H_GPTxYq51QlcOjSyJ7rk-yL2z13_V9Cokn9QcsRxpLFAN9x6B5f3eBf_O1zmcUf0jL3SOJfDE2hvJ6UE43PVCpYs0eewcizltrNKO9nQiLR7XkoNJcZIHXfd3SlYrAgMnwgcEjcheY5JM4uTIsUGiQy_X7l4CCvQEQ4LqGo3IJTD4cnbve53ToeBhXvrYWBzry4U6ZRpEAJBHJk5llxSO9uVmfT_EXpqYYSvg79Fr_P3llpdm6WCeD2AXc3oG5D9p5VhDAE_W9hc2fkvFRpvr1OgaN_w307MO2bOq5E2EtZv8wXkdDy80WIwcpGVsMfOqa_Ub0dZhhIiWvcCzv-zpn5ND_e4XGW3-5p4kgVamsaMXbkBgQ_2UGxT8N_wG4BQjX1Jdtr1Xvma2SO_ZpwSpmZm4BGHGDJqgQVIBOMO034_rBuMsaMp_FqhKAgXDIRLW8iF6ycIPyIQm_Be9TLQ-EcVJhMFcJoGB8M9FNQGt5SmTDO411DEIhvk91hzpFSUUx5Vry6cPORiXU0gfs7Ul7OTRt6btHxKTHCFV-1fme5TOQ9WihEkT9k1BZqW_6eP0HvPPII2Ne0ZQeFiD0FPYDNlmkW_y8J8Nh2hMlkGgSTQTlMzlYS9E8qaDtIBMANILLyogOaulV1--VGcc1uzQHP9ImxX1jRuI82gVM_Q60yW056c4R4C-GuzC7VDUakJPZUTRX7uFAqA4FQski8prGSXR65mmNHsThWmUsdElLXsgDOj5EAjJ73cuFr5km0SMQMkbsqW_8kcgq5A-oHocBmBG7hK3lPr0hvOK14r3aNT2QjlZWuHXqnAnA7dHwGvt4YGuRhegq1vcBoSsfyhywcpOzH0jNSJKe_TM94n3dG7jqEpJwf0COYjO0wq_tiZMYO_m2obyWUcitBcQf7nX4lnv90zMIl1IqGl-eQHd26jmAazNCUH_SOGWq4z9pUG9OMBZcDcdwMWhtUFrqAEydzh3T59BaYO5UxBK3XAq-vy3eS_bkWsKW7nR51a1e2o6JZH2SFgbRR2DrGtlKKx0ssejiv_Qy0u-q6kyWwZYuPMFhcJr2PFI3J--sGOa0NJr1TR6kkgb4Ru1H4iBziqBijoSpCLgbmiLlZLxMK2s-LTj6ZFInJUmE6enFvV5FqC731GtzhmXyzpVLoj9fSo_1tY5yZV2McSwo0kr_LrXKBkB1wRFA=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "product_details_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-356f232f-5014-481d-a107-fc39820f4fbb",
+                        "args": {
+                          "agent_name": "discovery_specialist_agent"
+                        },
+                        "name": "transfer_to_agent"
+                      },
+                      "thought_signature": "CvYCAY89a18f4lzhTa3UxZ5Z3b9spwe1YK4pLqsOfjpV2mWozP-jkWJTiAcWQw4dRbFZpWwV84IoyK32cDW3xsDZftOSgIqm5tdpnx7ijjeqwHk-LxfxF5imDxdnU77FfxrG7VeapHAEs7sXSYuRC9wslkk18bjPnsuVeLW7HOc7CJ78Tfj_lKh0SLXeW3NelAaoqFGybtOHPJ6mvddDdWdIH0IZM24vnKwCqimkpDONIZEx88hMGKMRCF9idapMx5SXQouYRDSUINtSXLKLgjbp2YiuSxHfqx9DI8irHhqarLNFyJlj5P1hyqj1N__4jQVY-n2dJbnsj_OJHmiO5PsDvAgHsFruMQlf6saguSeUbwikFR1aa72a12WZhePWo8QmyCL0T5TMRunp-2I071NeY5csPNAEMDI3uBhQq1npPBcS5wR26OUkXF_RyRZEs_Z2LFZAWzjU5AQneq0JKwE11hR5jkdaEdEzrRBywhLcJULVYGuQRm8="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "product_details_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-356f232f-5014-481d-a107-fc39820f4fbb",
+                        "name": "transfer_to_agent",
+                        "response": {
+                          "result": null
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-6ff7df65-6caf-4b04-b93e-e7f3547d449c",
+                        "args": {
+                          "skip_same_group": true,
+                          "primary_query": "cotton shirts",
+                          "min_price": 1000,
+                          "top_n": 25,
+                          "max_price": 3000,
+                          "queries": [
+                            "cotton shirts",
+                            "men's cotton shirts",
+                            "casual cotton shirts",
+                            "full sleeve cotton shirts",
+                            "half sleeve cotton shirts",
+                            "printed cotton shirts"
+                          ]
+                        },
+                        "name": "search_products"
+                      },
+                      "thought_signature": "CocIAY89a1_nx64WNPMzQ5b0yPmAUvl16Vo3n2iahi1GxL-HELxezltiVkSCJVUBKJF4PH3vu9Zl4VSGZJXML4LkzLZf90HD6z6siOai6CE_HAZ6WyhVJVNJJCdDBWRB13Kt3OcQTWYTLKEk4TVue6ELjcCfeERJy49G_R8_4haUmIFld9f27Wm0ePtIY9vdyXG9yOmdApiD5Hbn1NK89xVDPjaMG0IWTWwOcEXbF0wilF138YimzAEki09hXvaA4GtfyxkIxcvetS5JoE3iDDtTZSU0doXZBW1c75-CKQGVmU3WSacLelHaZmEZHVZPwZHzec5FwU96aptOWw6DuTLfgiI-0wVVuU-ZS8c8SUjJI_yWslV38U2vXMFKSSkbfpQe9L1AWkn25a1t4_LhvIxAoOBTd1TkuZG7pKGFbLMFCeSZQGk1xLhdVRnwLuNSZmCQQf8nNR0ZvJyAtWKWR7Rp0LnMuUyODHRhrNQvHbVX7qKmqSSY8h5YTm7DsyGFQgRWVt4GCpsLc6QDRVlihRGUehFjGJJp3RwiiajBE3Ht-np27EZUxtkfv_NKd5RBHcwcwHc9yumkbF4nfV0ZLbY4CgEbe1pRQsb-6V-zoaJKpwpmH6UwRDlHD6zMCTFWH_dFTZXPvI9EuRtlwPAHM33Z_zg0NSEBis94zcets_1lzA9Ng1ISEPZVyWprZInJFLcymvjulYaB-eyNjjnfbHXGhmYnXx6H9-0jNfrLBWJ78f5JSRKdKsugtD6TRS8F5STr0O9iAji6cN8CVc2b-3MKNNi_Q-jDnEPjYGyymyGN1bbKnRDwHzGQ5EivnMVQ8RQvCI9BfAn1N-_me5r7P8lG33dSTJs314W1uqm7AKMtm4yzkJDZHAO-jC2kkd7ft_XpKrLDQYnJV6dwVLbwIA98FpgkyDgDN0oxJL3Kkd96YI7TyZL4w-Lu18PVNE48GCjOUCJrukKwCCHojy1zlNltCPVrAVvP3cZb1-CLy-mwfJVWzKxCi1aWPuOj3Acu8q10FSsUwlLouS488bchEn3-UGvSK8NV51MoS1QjgQh7LrqSqR_IHNKrKelGn56WPRvp88tKQ-YLUZo3llUYo7eCnIhgAiMbea0iH3Ye0XdkvMQpkrqtPGu0IuWCuzb_ln4h-aPtGiUx14LzUT7QN3yZaNlcCX6upGTZlIDfzw5V-E8qFr-zE-fPIiqm5x1Ib1nPV-HG-4w0hCD-JR5zzEZtw62VnZeYWmDOH1KLi7qq6d7G3064qQzTmbMQAwoY86gOFdKvQM7nHZEo42-cu057Vmb4P0I1BZrKJEttpkAO0IYt13zxHJROSuxj92L4GqX2KwesQt5p0Ldyz20yLe1yNg3hxT7hER0="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-6ff7df65-6caf-4b04-b93e-e7f3547d449c",
+                        "name": "search_products",
+                        "response": {
+                          "text": "[DiscoverySpecialist] `search_products_tool` tool returned result: {\"primary_query\": \"cotton shirts\", \"status\": \"success\", \"products\": \"product_id,listing_id,product_title,product_price,product_description,vertical,average_rating,rating_count\\nSHTFNWGVTZUQVZEM,LSTSHTFNWGVTZUQVZEM8RGLRY,METRONAUT by Flipkart Men Checkered Casual Multicolor Shirt,1260,,MensCasualShirt,4.1,637\\nSHTHEDC3Y2K85RDP,LSTSHTHEDC3Y2K85RDPHNJWSD,FLYING MACHINE Men Checkered Casual Blue Shirt,1139,,MensCasualShirt,4.0,69\\nSHTHCJW2HZBUJFND,LSTSHTHCJW2HZBUJFNDOUHYBT,V DOT BY VAN HEUSEN Men Solid Formal Light Blue Shirt,1124,,MensFormalShirt,4.0,5\\nSHTGUXEUHGCXFUKE,LSTSHTGUXEUHGCXFUKEJAFIMS,PETER ENGLAND Men Solid Formal Yellow Shirt,1494,,MensFormalShirt,4.1,93\\nSHTHHEDJHXFP5ZPW,LSTSHTHHEDJHXFP5ZPWKZXSHR,Urbano Plus Men Self Design Casual Red Shirt,1199,,MensCasualShirt,5.0,6\\nSHTH2HEQSQREVJBH,LSTSHTH2HEQSQREVJBHTC7TYU,Arrow Newyork Men Solid Formal Blue Shirt,1619,,MensFormalShirt,3.0,6\\nSHTHG76ZG8BMHGHU,LSTSHTHG76ZG8BMHGHUFCZMTQ,THE BEAR HOUSE Men Solid Casual Pink Shirt,1047,,MensCasualShirt,4.5,41\\nSHTGTDUFAAYHQGFT,LSTSHTGTDUFAAYHQGFTEJP9MZ,VAN HEUSEN Men Solid Casual Blue Shirt,1356,,MensCasualShirt,4.7,9\\nSHTGKNBKPZ8YUHPZ,LSTSHTGKNBKPZ8YUHPZWWTW3O,ARROW Men Printed Casual Purple Shirt,2498,,MensCasualShirt,4.4,30\\nSHTGZF49THPXZBFW,LSTSHTGZF49THPXZBFW5JOGTI,Arrow Newyork Men Self Design Formal Beige Shirt,1125,,MensFormalShirt,3.6,19\\nSHTHD5YKAFBZHVHH,LSTSHTHD5YKAFBZHVHHSG4SVC,NAUTICA Men Checkered Casual Multicolor Shirt,1431,,MensCasualShirt,4.1,12\\nSHTHAUJ8JCFZXP2F,LSTSHTHAUJ8JCFZXP2FDVIR60,United Colors of Benetton Men Striped Casual Multicolor Shirt,1224,,MensCasualShirt,5.0,3\\nSHTHDWP8GBZNHGPE,LSTSHTHDWP8GBZNHGPECFLDUL,CRIMSOUNE CLUB Men Checkered Casual Purple Shirt,1399,,MensCasualShirt,0.0,0\\nSHTFDFTFGGAHWTUS,LSTSHTFDFTFGGAHWTUSUAMN2G,VAN HEUSEN Men Solid Formal Blue Shirt,1057,,MensFormalShirt,4.1,25\\nSHTGVBURB3NP4PGY,LSTSHTGVBURB3NP4PGYRAQWCQ,RARE RABBIT Men Printed Casual Green Shirt,1484,,MensCasualShirt,3.9,40\\nSHTFNWGVTZUQVZEM_2,LSTSHTFNWGVTZUQVZEM8RGLRY_2,METRONAUT by Flipkart Men Checkered Casual Multicolor Shirt 2,1260,,MensCasualShirt,4.1,637\\nSHTHEDC3Y2K85RDP_2,LSTSHTHEDC3Y2K85RDPHNJWSD_2,FLYING MACHINE Men Checkered Casual Blue Shirt 2,1139,,MensCasualShirt,4.0,69\\nSHTHCJW2HZBUJFND_2,LSTSHTHCJW2HZBUJFNDOUHYBT_2,V DOT BY VAN HEUSEN Men Solid Formal Light Blue Shirt 2,1124,,MensFormalShirt,4.0,5\\nSHTGUXEUHGCXFUKE_2,LSTSHTGUXEUHGCXFUKEJAFIMS_2,PETER ENGLAND Men Solid Formal Yellow Shirt 2,1494,,MensFormalShirt,4.1,93\\nSHTHHEDJHXFP5ZPW_2,LSTSHTHHEDJHXFP5ZPWKZXSHR_2,Urbano Plus Men Self Design Casual Red Shirt 2,1199,,MensCasualShirt,5.0,6\\nSHTH2HEQSQREVJBH_2,LSTSHTH2HEQSQREVJBHTC7TYU_2,Arrow Newyork Men Solid Formal Blue Shirt 2,1619,,MensFormalShirt,3.0,6\\nSHTHG76ZG8BMHGHU_2,LSTSHTHG76ZG8BMHGHUFCZMTQ_2,THE BEAR HOUSE Men Solid Casual Pink Shirt 2,1047,,MensCasualShirt,4.5,41\\nSHTGTDUFAAYHQGFT_2,LSTSHTGTDUFAAYHQGFTEJP9MZ_2,VAN HEUSEN Men Solid Casual Blue Shirt 2,1356,,MensCasualShirt,4.7,9\\nSHTGKNBKPZ8YUHPZ_2,LSTSHTGKNBKPZ8YUHPZWWTW3O_2,ARROW Men Printed Casual Purple Shirt 2,2498,,MensCasualShirt,4.4,30\\nSHTGZF49THPXZBFW_2,LSTSHTGZF49THPXZBFW5JOGTI_2,Arrow Newyork Men Self Design Formal Beige Shirt 2,1125,,MensFormalShirt,3.6,19\\nSHTHD5YKAFBZHVHH_2,LSTSHTHD5YKAFBZHVHHSG4SVC_2,NAUTICA Men Checkered Casual Multicolor Shirt 2,1431,,MensCasualShirt,4.1,12\\nSHTHAUJ8JCFZXP2F_2,LSTSHTHAUJ8JCFZXP2FDVIR60_2,United Colors of Benetton Men Striped Casual Multicolor Shirt 2,1224,,MensCasualShirt,5.0,3\\nSHTHDWP8GBZNHGPE_2,LSTSHTHDWP8GBZNHGPECFLDUL_2,CRIMSOUNE CLUB Men Checkered Casual Purple Shirt 2,1399,,MensCasualShirt,0.0,0\\nSHTFDFTFGGAHWTUS_2,LSTSHTFDFTFGGAHWTUSUAMN2G_2,VAN HEUSEN Men Solid Formal Blue Shirt 2,1057,,MensFormalShirt,4.1,25\\nSHTGVBURB3NP4PGY_2,LSTSHTGVBURB3NP4PGYRAQWCQ,RARE RABBIT Men Printed Casual Green Shirt 2,1484,,MensCasualShirt,3.9,40\\n\"}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1777733193.398944
+        }
+      ],
+      "session_input": {
+        "app_name": "fk_agent_python",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1777733290.703379
+    }
+  ],
+  "creation_timestamp": 1777719850.5173109
+}

@@ -1,0 +1,325 @@
+{
+  "eval_set_id": "eval_set_us",
+  "name": "eval_set_us",
+  "eval_cases": [
+    {
+      "eval_id": "hi",
+      "conversation": [
+        {
+          "invocation_id": "e-6aa06706-afca-434c-9d94-60012b2c2f81",
+          "user_content": {
+            "parts": [
+              {
+                "text": "hi"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Hi there! I'm SLAP's shopping assistant. How can I help you today?",
+                "thought_signature": "Cv4BAY89a18rtfJuoy1rPpuU1iZ25a4_1beeucBUDJlJo9Ce38TcJj5jrvat-D7C3aeCl2mVQl4qKSF8hD985ZfBlFztQlYPaxl-eSupioOUxBHjU8sUcoW7-KoRZQNzW7pr6fFrLNW3_FIxXq9q76gXGJRVNrgCJ_16_EJHZlaAaFrSLQ3KPG-Xx_QQeYOCgC3UDd_-JcepjMvb_K4L17zj71YqPLaVukD8aNd20Xem6A2eXaXt2LDJvyjt0GlNKoQDAea_9ULTn-EjJtay_gXuSBqdO-u5273Y37wDjKPKyyb1kQJpbZ4az61b9rPApVWCeajebis_fpH8ol6vILE="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1777734016.001455
+        },
+        {
+          "invocation_id": "e-162b46b7-10c4-4dda-9832-cd92dceee498",
+          "user_content": {
+            "parts": [
+              {
+                "text": "jogging shoes"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "What kind of jogging shoes are you looking for? Are you interested in a particular brand, or do you have a specific type of running in mind, like trail running or road running?",
+                "thought_signature": "CvsCAY89a180Z0wjJ1eILTgTLXzGhPT7Y5W6sdpkMY1p5xwHQrV8cUO726jQkdR7rbigcSl1fQMdNrGu5sdE3t727Y-e0EeFv9uGJO5TzlO-_dgnFQo1rRyI84cVQuOZHhTW6M3C5oFmivcMZST6ntxRuCxq0C4WHckevKGs0R3uHyw0uzAV6o_NvSxUL1iVF0bqubm2aJ7PwPU0G2wat60OUE1NUu3_qqioYEFJ3X79TZN5B6WGYv05Hnm9XhK82phTmm7gjOBe6RgNzRQBpRGsmUuJgyyQ439TGLACm8Gp6xPxUhTQmHDr7XE3sIyvxwgMD-OxIlAzwzp6fROEONxU0vN91ZWQVo2u9GQvYKo4d7butvS4HUZCApHs_gs41R6tLnLe5DZ6e57WwTwZp4qezBN8_hSYfdM-fbn1Q-akwqbGFAlOhdw44NpODRkk_aTChOhS3L2NL4hLA4N9u-_Tb9nE9eYLAAzs52xMhtiXfhgf7JIOFI_tWFFguA=="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1777734025.2833521
+        },
+        {
+          "invocation_id": "e-19983b48-b4ba-4c7f-acbb-e49a5b42ad2c",
+          "user_content": {
+            "parts": [
+              {
+                "text": "confortable jogging shoes"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Here are some comfortable jogging shoes for you!\n\n### Comfortable Jogging Shoes\nThese options focus on providing a cushioned and supportive experience for your runs.\n<PRODUCT_IDS>[\"SHOE_1\", \"SHOE_2\", \"SHOE_3\", \"SHOE_4\", \"SHOE_5\"]</PRODUCT_IDS>\n\nConsider the level of cushioning and support you prefer for your running style.\nWhat's your preferred brand for jogging shoes?\nAre you looking for any specific features like waterproof or lightweight?",
+                "thought_signature": "CqAMAY89a18Yu4sLvZtYifMmpyzp2k9qnHwHoHGJGMcHISgrnkkWZ-CaUmlIz-Sb3Kct5fx7DEk_Mb4f2lPv3XthdPv4Wq-Cw5tOL2lGlLS8yQMH6gzsgfm62qcsspfyr5dozxT1D4Z5BY2Oho5f1xZ2ypbqMjCHG3DJaX2N3nAOuEWFJCtccT7bfjiR3nIWSO-6lZs_LkqvPwMSzfZEYAfbiZ0wnilpL9LPcb-Hpl_PJraeqlZ0JQuCX-49jIguSe78PcpqpLwIM261-0E37dCczVvMcywusv4OMx51TeWeckcH-lyqsGPO5WSIY82vafuuOpgY14EmojnZj6QhK-r074Hpw3UZ7ULQJuTxF4ZTaKFMdiWJ0tDB0aqObwED1EYl2ih-Se1rXR08hQQ1DInXsfvYUfqMHK6UtJiGuvICajjCU7w38U3NNY8ZUid7fyvAklq2g30VfE04scEATvpdXqnD2a0ytzupEboEtKS_Iik6ePudfA4xJsdiAXJRaJCWCRekpDR34AOP4f6B5gMk3QGLdaeaEv_8xFMSKpIDFT9dBPmKVpHxJIVqKRX-DXMP71F563y9mOTxNNgAAqjEDW4zRoYCyrfJ87tmZBGmb2ADdPRo9jKWUK0KrlpfOcAHbrmDAVEzPQesK4CT9TGKmggTgXRgNQ0dM2vh21vX-XqKmGTXvTbX2cV3xnTYy5r3IW00K8ZYBy0cB0lLRo7Y6m3OFrAuDmXFl_pcO6Mf5IY9wTcpcHiEAlerdtslyznFSZHN2BcJ8Zx4VWOckt8iABpG6jNrA_jBUlLFAemQQX-0kWsSZzqO4slPWaKb7fEeJXN9_9LQ28NvECHRl2MFAYOQuhQoGECzrWhQtl6tjNC1cINyl5wNWkfcFwcAdKpYorjshTtqZuV_t6KG0vV6ixOV8EJ8bYGigcifcUcmPlN_rhqdTSnKS_nIJTyIXuDIYjucSObX045jDZDduBycBZGSL5MZ9L3XyctFk_-j4stCvB047Z32N-g8ebPt2Gra8NfOAoNf0OiKnsY9GeRnkwwR1GvFEoRHJ2IovMiWYo5BIi8XPSxUd0sbRP-t-HY_mlPwOOEEDD_RrGM7P3tfBOHeUYXXPXwJoqpbquNZvJepv03xbZ1d_13GtI9b8dtlxiIBBZSs2QncntjEg9PDY8ljtEhfwfqbt-8Ft8Z662cgiukiD99RsrjC0uby1dW4kVR4RLypSDLBjOhNO38Te_2sHz4CZQYrmCO8xPWvNbB1-pw7i9qEcezliEJZo5hwnlDQzlddenG21tP2H_y6qiXFwmpBghV1OPWRFZAQjFqjnv847agSswxya8g4IfjeQ1JizM6TP7efYX1jFdC6kwADSTUBNd8673fitf8spu37uC093kKm6Ses8K8UgiHEFrYAXcZTTa6RLMkKpP_hBbIpj6QOpD_8NRy68Zb6BLgBeeR-HQ8s28heTyYChFAOF1CkyOycmIPyOe-xZGcVpNcQeFHBCOmh1IDprdz8Zn6lN_x_fTH7C_tth2853GqDFKq_aIqGovMrxVkAe92QsWerOaB4uOLgnbNKEYEWH98wPg8qZA-bPJ44OI9sIo6U8q4UuYBh_el1R2U7v5ycYQg0SI3KR8wk_BIeFUS3yrqy8aX7MdeONokUMgnqiMLwzQkGWneP2goglH70tCBORjpMfzCdexXoqN6Vi1_zEHVYkGYggyjvtUpNwwkfPLmxXExXnveHhHjrAlPPXG9S5viF7RJSKoXKXknEbMIYyUWjtPsfFkC9KY-qCVxalY_GnMDVNQMTHwDPgIemtS6OxzKF0FeI-mDaHIWR6AfmZH9EvQ9Wovu1iz8ytkiY4tgiKrgF0Vy0dWnsyasMuvUAaeNsLP5XW3FIKDPDH4MoYGpWBdH-lBVTen6kSzF4PlrsU5ru70egURQFNtu4Pl57KQzYHjl-Gwl-VN23hg0xWdyPcGmFERaOgGuxInAx1400D_Vma9NXzFmFKxMPMjyZgVLIy_o2JF_8W8nQuRHibgQlKllHtJqhaRVVqZVROLS2AFKdkiNdLi7A84egDvdtBbpbITavrM2MtiK5kKL7ic8="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "session_orchestrator",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-25637ab6-7b4e-4f01-afde-24cf16548649",
+                        "args": {
+                          "agent_name": "discovery_specialist_agent"
+                        },
+                        "name": "transfer_to_agent"
+                      },
+                      "thought_signature": "Cs4FAY89a1_9pVRLbS9pSiY1S3qQKG5OpUXqIbA0lWgSiQdEoSWCTbMC0XUbgDj0xbvDxUIfV5ZbWST_Mmtn3WU8bLj_q9n5KxVpkDucH8bCSEoXN1BWzDq7scFrdZ3b-ZF5qrhc7t16mqn8y2kwdDhDwLu-p3IalylKMzEXc-FHPWH8X5VcRF81LuFNXVa93SZ00lsttmSvNEp11qJgiEjD76ZdKLua9bNGPz8Rc67y0PsOI_-h3CKrrweUhRCOyqdA7JBhR8mD8MUgcZXcnOcniS3vYUkSWJJx25bVSDz2RBxZ98opD2QOqcS4lFuNP3n0WKVq385uDU4vhmpYuEu5AtAIrsYA20ak1ECC1OIIDlO2c3aND9N3oU4cSuRlVUlKbJ_xeTNu77EX-9cF0aGz-A233cGsK2JJSKklugzz9DJkLz5A581SSe7ZwMlA5n7ZoiUhfqf0uwUZwzHL4V9LsOjBQH3OYu3wGY61tve-9_C6JWa56ApWlxYD_5GWIkSjWGOPsG-x4OJP0ILhri87v7aa7L1elo8jgVClhIzdictua0Vu0aOwAscC2stb4IMZtV_Cgya_HuZlIPFXrcOmRKYMQwvIae2TZppxQgdj41VEjZ9IF2WvVcvSQsHdgUVOWZbojswsG6yf58H8QgQxUG9UG6HkuM2CblE4_JMT4MtQlNdHtfeVIieGbHWnwgWa8DdX_aioyRzqY11F3Fysrsjxae5HMptcrKQBNiyS6PImoYE__FdTnyJJlO7SbVgi1h14JGv7lLnuSbjPQtA483i-Mks94zSgHK9lEBs6BIU208cdfm4CxZVpEX_wtQL8cgdwnYIWT-0lElhsPTL2pBiSnMNhj6qjiE8Opnai5vpf-7jcrmm0CAjlRaJlos-7ptn9BmElH8jb7KJcUFHXt_3X6slIoliP8_0E9j0oYKPQqrDvyCpvu37OFB_EuA=="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "session_orchestrator",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-25637ab6-7b4e-4f01-afde-24cf16548649",
+                        "name": "transfer_to_agent",
+                        "response": {
+                          "result": null
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-0de2c3e5-57d1-4994-b253-0de8f738be27",
+                        "args": {
+                          "queries": [
+                            "cushioned running shoes",
+                            "soft jogging shoes",
+                            "jogging shoes for comfort",
+                            "Nike comfortable running shoes",
+                            "Adidas comfortable running shoes"
+                          ],
+                          "top_n": 25,
+                          "primary_query": "comfortable jogging shoes",
+                          "min_price": 4000,
+                          "max_price": 10000
+                        },
+                        "name": "search_products"
+                      },
+                      "thought_signature": "CsoIAY89a18Lvnvlmfju5jcvKfBSedfMlbtS6DqPSRh8a_TXq-eIUXl_cLccEXFP7h1QTrBN7OZdRRDfFKOh3KWCG363N6agETmrBc6KQpAVbLrbUIM6vnwewVqoAmNcaSf4_y_Ccg1LyGXPzTxBkSMIDLfqq1mzjdT9A6bd9a7HwYs0QNWLOsRTyMwgfhePv2drs40e52BfVZEQLVIrxm44MdDExVs_Kl_zzIsOw8TEfGVixvLapDRKOrdllWLByCzTUlPUUeR97ABBP480k6MwKmlWCcJGQcjcfnq-paZQIqEaFkUuH6N7ZKR_7oTLOfQeP5cfsvhVLpylwOHbH40VsvgL3Ylgc2EzbovsGOvLUwv01V4XyNfd0Vw61zz0xQd7CaIZ_AfZKGDl7llvkvw2y7PVNXlQ4BHQ1PEISd-_6l-_ezLjcqNzbW1Hf46jdWuNMANZXxHuwlmT7lSGIQRBaE_BAO13Np47b0BPkL4_fBElkytZNITiTxOORXPFdISu9O3hslnUrzLMmlHzEv0tWk5Bv_qSDmWR8XVDYv992S1M-kM2WSlslrp5P6V9yzA9VJNIGFyuJ7-aUJM1kyFbYXoRlBwyrBsztn9mtJ-9kdhkHW2k4WALL8wQsAN6ZECK0o1WFDdDF7dOGYF_19LC7rAkv804LhwaIqSWgHvEnoaUWswz9MuhkELV9rjrGR3WAZ7N5t-ZMHnATqNNWJW7OYuBBvgJ8d0EyeERTcG4pqIwayIqRhcjJkBpuJB1TUUn8jOT_MgLLoeN_1Eo1cxuefmLs1YmdcDio0n_DQA7ZAtM6vxLgfW078GeZ0wAJiqyfwf3mqzcvmBetCoiePJabLqznQ4jRGSJqscKLaya-aTuzOjgP425SyoD2I5DSx519i8KFFZlOQ-YQ23S9m3hA-xKd2Tp3DaPKYkzSws1E_C3gWEiRQXvdKpOcd6qmx8s9xgkyLTaOQpRtE_Q-o0tGTi9vxCd2dlG-wcuNxj749ppPBehgCcbuvnEH4JmbHB3MYQIE7fPu_CtNkDf2a4qUxSnqOsKbunXGI67PjXMmT4j-PcgPdDzge4u-hLwYJWro3JxzKZvavbXHThllfEtHvzDj93istRIKJMGkoyJPFFxiXGroi9Hd3_MduDPfsQs-F914lqfboqkQVOqYh3aiJFcS14GY1xjx0KA8WXFOWvkv5atgJT01mC-MvnSoselDtHEqDxQ59CG610_1gI832rAFwxYrijCAVP5Nop0htFw66VMTkA2Ia8f_p1ns6HcXm9YJ-eRD8oq3QzFmx4XUfd5m7GoKhdfk0BdwYee2yzGRoXjWryFPa0CjfiwuHBBut6jlV76yO29T9EvdZxsARqTI3GMKJ7K60mOfWsOaUQGNeUl2GafVO1d7NMj3w9xGUnthZlU-lEVFnJmx2ZtVTBu5nsT50a8aiqJpaMJHn9PExFnJQCU1L2f"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-0de2c3e5-57d1-4994-b253-0de8f738be27",
+                        "name": "search_products",
+                        "response": {
+                          "text": "[DiscoverySpecialist] `search_products_tool` tool returned result: {\"primary_query\": \"comfortable jogging shoes\", \"status\": \"success\", \"products\": \"product_id,listing_id,product_title,product_price,product_description,vertical,average_rating,rating_count\\nSHOE_1,LSTTSHOE_1,Comfortable Shoe Model 1,1100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,5\\nSHOE_2,LSTTSHOE_2,Comfortable Shoe Model 2,1200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,10\\nSHOE_3,LSTTSHOE_3,Comfortable Shoe Model 3,1300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,15\\nSHOE_4,LSTTSHOE_4,Comfortable Shoe Model 4,1400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,20\\nSHOE_5,LSTTSHOE_5,Comfortable Shoe Model 5,1500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,25\\nSHOE_6,LSTTSHOE_6,Comfortable Shoe Model 6,1600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,30\\nSHOE_7,LSTTSHOE_7,Comfortable Shoe Model 7,1700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,35\\nSHOE_8,LSTTSHOE_8,Comfortable Shoe Model 8,1800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,40\\nSHOE_9,LSTTSHOE_9,Comfortable Shoe Model 9,1900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,45\\nSHOE_10,LSTTSHOE_10,Comfortable Shoe Model 10,2000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,50\\nSHOE_11,LSTTSHOE_11,Comfortable Shoe Model 11,2100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,55\\nSHOE_12,LSTTSHOE_12,Comfortable Shoe Model 12,2200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,60\\nSHOE_13,LSTTSHOE_13,Comfortable Shoe Model 13,2300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,65\\nSHOE_14,LSTTSHOE_14,Comfortable Shoe Model 14,2400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,70\\nSHOE_15,LSTTSHOE_15,Comfortable Shoe Model 15,2500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,75\\nSHOE_16,LSTTSHOE_16,Comfortable Shoe Model 16,2600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,80\\nSHOE_17,LSTTSHOE_17,Comfortable Shoe Model 17,2700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,85\\nSHOE_18,LSTTSHOE_18,Comfortable Shoe Model 18,2800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,90\\nSHOE_19,LSTTSHOE_19,Comfortable Shoe Model 19,2900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,95\\nSHOE_20,LSTTSHOE_20,Comfortable Shoe Model 20,3000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,100\\nSHOE_21,LSTTSHOE_21,Comfortable Shoe Model 21,3100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,105\\nSHOE_22,LSTTSHOE_22,Comfortable Shoe Model 22,3200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,110\\nSHOE_23,LSTTSHOE_23,Comfortable Shoe Model 23,3300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,115\\nSHOE_24,LSTTSHOE_24,Comfortable Shoe Model 24,3400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,120\\nSHOE_25,LSTTSHOE_25,Comfortable Shoe Model 25,3500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,125\\nSHOE_26,LSTTSHOE_26,Comfortable Shoe Model 26,3600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,130\\nSHOE_27,LSTTSHOE_27,Comfortable Shoe Model 27,3700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,135\\nSHOE_28,LSTTSHOE_28,Comfortable Shoe Model 28,3800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,140\\nSHOE_29,LSTTSHOE_29,Comfortable Shoe Model 29,3900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,145\\nSHOE_30,LSTTSHOE_30,Comfortable Shoe Model 30,4000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,150\\n\"}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-63601688-53a9-4551-ace0-ec13f35833d5",
+                        "args": {
+                          "top_n": 25,
+                          "queries": [
+                            "cushioned running shoes",
+                            "soft jogging shoes",
+                            "jogging shoes for comfort",
+                            "Nike comfortable running shoes",
+                            "Adidas comfortable running shoes"
+                          ],
+                          "primary_query": "comfortable jogging shoes",
+                          "min_price": 2000,
+                          "max_price": 8000
+                        },
+                        "name": "search_products"
+                      },
+                      "thought_signature": "CrQKAY89a1_49XtqxuIcvY7vxeC_O92GUbQaBXe8qUYwq14Xv29nmGcu7g5O2pwuk_YQiR2M4QCEHyNsL0QU5XtP-a69o1VkhfG0eMksVXFwDSu92RY_3ixx8YMDEQtO1ZjXdVU5Hivliq42rjkg2QARttgEPYEYsxePtoFn8Z2DQTu5dl56PkeqTJGb2MnI6oSgqfnKwBgB8tY2ezaL0xoxio3QjULal5rl50wCAWubJX3Fqz2k_OP7do4RXsCUG1wXMoUzGpkBi8KQK2U7wPMk72q3QA6JFlTgr6-KS7Odu38iuztHPt7Mej-EDXb-nviFdJ-x1ABk0sXSJKA-_V_F_AoCUe7urTg1V9qMZXTABIaoSyEelbQbAj7KmfmU6SxmsNg8QWHOWin5rxyfJWUR2EYbejH5KdF7EPAXa03X9euLH7gL8E7BAij2x8EDDLtiNtCdzIRKBj6qhNMIHIAeB7qnreSSIK3DoYbyZwibfHnzgwCQxWDrLWtQkmX9oKj7Yv8usMV_vCzqdDMSQsEcLTbtBfoAvYTOmL_TAgdIUPl2keA2qTBzBAq9J3EABd8TxNF6Wo6CCHarWdmlzZ9UpWLwJJLXJo6K-ZujZ73VdvRYULOVbrB2LH6_14n8Ozn8slkY4yf15DpKqZYM8G7Iy1rhqqvG7B4cfiuPsGR7PnXQPTu_LiGN8d-DqRP54iDy_sC0Ou-w4oTRJDmkrh5Bx1_w9wdgCzEGcLgQPpIReZp0h4ju_k3nTVhwj9nRtDQk6_-LD6G58PCx1CRgVfLtiRWWv0MxFAqF_FhDR5obO1t_Sawatrjfsyn8WzKNf_Ktw42VBsDrEg6crGHxYNhuFsdWPzdSw_gReUgGV47reK6oE2azdzh9e8b0xWhCrztfmiIuYSf79XN4HQ-6WPzcJpqlVBrHqZBe5RTs_WTR8ow_P-aEmMjNP3wtk3_j-pJMtSor5GaqS7CB4iL8YUHCHAStISaXToY2BiELco_YSKbbEq4kitcBu92ijpIIinJapfw454Cym27FLSq6wkXKRxK1or7dEQ1ogGpMfAWgvMx1D593vdM-gX4IHpZWbjBezaTtr-Dm3kJBGgqHnooz327W901dYGVjHd6DKZO8oHzg6IyVS8MDZZK4OWJRM_LbzaaIMqjw03-C-OvRv1G_x0ow62hsM34B9V0DMDJrVUgHZP9ep0PjgXxlEiWb5mGTUu7HmkHCG5oQGkh4m5ZSpmiWL0exqaCnc05Mz9DqWKb4te4HaTrgaRhANSDYDX8JphhCiFPNS7Ofo0zU-QlqQxX-WeZLOYdpMIzXSFrbR9lRxSTPZJ9ImsN2WrdWqJ16BZLINgZt6hDnAyCau4NZNk1JSx0Dr2mhzo2AtybLw42i76c_x0LWz4ptKowUWkO0MjQoFwwwQL24VHUZUV8SyFiCw-pm3Mf5BIzgFLG6KERAbWgbRft7hoknqwojyYinRJGEC5RMj75M4blb3rRkDONf22rZ-roUrdnYoa8BndILOR8EZ03lKtBlBKbO6jlhKs3pS8eGO38ocxpG7k2Vn0irxuKAaln-hMjpvvFQtLpZEe5JHk56invHqqdIEo3S7z1B9glyTdvNghI6rjDIwWBQDTdqscJVtSQIRwurYVz_uWcNWOuU5iTPRTfI3qTeFExFhX_mUtd-dWn6Hv09Uy4-2_F1ZXdmdX6K_Za1QyeOus19yJclzGgNJmFMTeIhZqb9we0y1h46ygyjuGxB22cqd_v1cip87n_UjBf2wSUuph-N"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-63601688-53a9-4551-ace0-ec13f35833d5",
+                        "name": "search_products",
+                        "response": {
+                          "text": "[DiscoverySpecialist] `search_products_tool` tool returned result: {\"primary_query\": \"comfortable jogging shoes\", \"status\": \"success\", \"products\": \"product_id,listing_id,product_title,product_price,product_description,vertical,average_rating,rating_count\\nSHOE_1,LSTTSHOE_1,Comfortable Shoe Model 1,1100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,5\\nSHOE_2,LSTTSHOE_2,Comfortable Shoe Model 2,1200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,10\\nSHOE_3,LSTTSHOE_3,Comfortable Shoe Model 3,1300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,15\\nSHOE_4,LSTTSHOE_4,Comfortable Shoe Model 4,1400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,20\\nSHOE_5,LSTTSHOE_5,Comfortable Shoe Model 5,1500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,25\\nSHOE_6,LSTTSHOE_6,Comfortable Shoe Model 6,1600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,30\\nSHOE_7,LSTTSHOE_7,Comfortable Shoe Model 7,1700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,35\\nSHOE_8,LSTTSHOE_8,Comfortable Shoe Model 8,1800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,40\\nSHOE_9,LSTTSHOE_9,Comfortable Shoe Model 9,1900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,45\\nSHOE_10,LSTTSHOE_10,Comfortable Shoe Model 10,2000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,50\\nSHOE_11,LSTTSHOE_11,Comfortable Shoe Model 11,2100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,55\\nSHOE_12,LSTTSHOE_12,Comfortable Shoe Model 12,2200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,60\\nSHOE_13,LSTTSHOE_13,Comfortable Shoe Model 13,2300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,65\\nSHOE_14,LSTTSHOE_14,Comfortable Shoe Model 14,2400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,70\\nSHOE_15,LSTTSHOE_15,Comfortable Shoe Model 15,2500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,75\\nSHOE_16,LSTTSHOE_16,Comfortable Shoe Model 16,2600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,80\\nSHOE_17,LSTTSHOE_17,Comfortable Shoe Model 17,2700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,85\\nSHOE_18,LSTTSHOE_18,Comfortable Shoe Model 18,2800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,90\\nSHOE_19,LSTTSHOE_19,Comfortable Shoe Model 19,2900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,95\\nSHOE_20,LSTTSHOE_20,Comfortable Shoe Model 20,3000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,100\\nSHOE_21,LSTTSHOE_21,Comfortable Shoe Model 21,3100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,105\\nSHOE_22,LSTTSHOE_22,Comfortable Shoe Model 22,3200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,110\\nSHOE_23,LSTTSHOE_23,Comfortable Shoe Model 23,3300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,115\\nSHOE_24,LSTTSHOE_24,Comfortable Shoe Model 24,3400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,120\\nSHOE_25,LSTTSHOE_25,Comfortable Shoe Model 25,3500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,125\\nSHOE_26,LSTTSHOE_26,Comfortable Shoe Model 26,3600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,130\\nSHOE_27,LSTTSHOE_27,Comfortable Shoe Model 27,3700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,135\\nSHOE_28,LSTTSHOE_28,Comfortable Shoe Model 28,3800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,140\\nSHOE_29,LSTTSHOE_29,Comfortable Shoe Model 29,3900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,145\\nSHOE_30,LSTTSHOE_30,Comfortable Shoe Model 30,4000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,150\\n\"}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-88d799dc-45bc-4d6a-9d25-e435d20588a6",
+                        "args": {
+                          "min_price": 1000,
+                          "queries": [
+                            "cushioned running shoes",
+                            "soft jogging shoes",
+                            "jogging shoes for comfort",
+                            "Nike comfortable running shoes",
+                            "Adidas comfortable running shoes"
+                          ],
+                          "top_n": 25,
+                          "max_price": 5000,
+                          "primary_query": "comfortable jogging shoes"
+                        },
+                        "name": "search_products"
+                      },
+                      "thought_signature": "CtQTAY89a1_uFH0T4gYXX2yE7sW1AanRn8F4zxC4snq1oIMpLCcPZ1Y7UrZseRBN6Dd9IuEa4APwG9B1eagfk6pz0ilRLh4LzuUaYROIISh-oP39TFZfMNsCihdjXQINfdDMsQv91VCebgw7SL1IUMv47sRFm-sAEZBi8n6gP7Qf4-FABAZmGdMQ3w9jBxMShpqGnYrZtJ5cZbrridAYVlFA4b7_SHDzgwxCQ4yqJEY1IyVd6YKTiPclt0EyJiGzRCm1SaUH2Ojp8EWBTedhkHBye_VviCbbkcz7BjnZ4qYX6NtQW-cRf9-tCc8Sm3Qh3pyx9Fo82kvKfUnlvlnnRDK_OmIjbGRbVvRQfAeP4gejp3tsMk9GwCCgeusf5n8SAOzfCw_tujaipsRaeO-usXOWe2SMd3fYe4R90IjRTVDahXFHqyo8cp0MD_9NcyjOJZOyHF5Al6nQfesnSEzkk-Ba0-a1f60LuBwEB5zp__S93I4u-cWsFWkLAQy3ymsiGXrOsXhOvn-871Vxq0XLtsSJTDKyOZHp5LnnwRxc7Z0RCbx2e2oJ9JYQfidfCjhtENfk-VwVfpOH0exRfRcZdm6P76XMkGGiKokJdXgqDSk0S2j6Sw9WybE23tY9FsEaQnLtmVDtR6Kf6GgL-d-w6fMWMgwGQ2a7tkp_DGkQbL1slad16iHI3VawGQC-QS2IhrEMgw_FnKjR_z6Zh49a78FZ1vcQr7U3p0ciKPTG-UIrn2AU5dJUzb3M5Zbg6V0KMlcemIl32JE_IprabkgGmKutXC2TkV1m8OAfrRpNKUnRXq33CCG4J4Iy201vM14sey685DcUnzS0ZnUM76lT7T-v3pjKNdbxCr-P5oAAf6POftqSzR4UpeHV2HYuC06qlX7yZvKbQxXdtvZ3J1oM-63eJqq3an4hUhLHxIx_RhV3S8yBVO3NikX2L4wLNL-96eosSF9VE53sQpKU1E2EK39E0_Ya4cOrhmkI6qRDVUM8wBjZ_5JoX7ZD3_u1rsjjagRwNZP43fjflLiSTjmvCgAiZw7XWMWUdUq1CydOXyN0ZjqBAAMlEXQev2DzC7okCMl-nWdz1H4rZzCwLU1bmJPK3OcMkh_Ji1P0PI4gW3x2zLy0i0xYDrGDVJBOfNXL_XDpd58n4Ht0zocBAarjdLPjIq_2gW_Zw0tB3_Gw9CD4nMbFpCMu21JsocDZibvY9jSvJO8B34b5EV8HAlZEmXT8VeIHKIrYOfZcl5bsoUnYm56eC-9aiaf_G2mf5dZkbgradCeSkSU6UbHtYgH_SIMxJtUpl0FbrfsLJj71FbD6NW5EXA-Nt6up7U1cbXhQxSwUC4YfJO8l1fskYZtyLaUlxO1KTQTjllUiEgowEWkhGAYF9MjGgvVsrtlTnfNpWIbb9ODXVFEXmnKeJfs7nCLygpgmpxdBOcOc6kfJSBssmay2-_DDdG-lY76eYnhpapbEoMbHm3fw76Wp-mU5zEaMd2BYvh2RzM2mkCEIqW917WqVqEox8-hGJK10qRC6YZKbZeyN-Fvw5DTehzdZJH7xAg9yZKeMrK9SEq-LK8vXUVwqGy1o94CPJLsu_FRLuT5lQEOlr4zSagT1dhVlbuv94WuSYqWoh5CA0CLt6VHomc2KltPrf2uskceclUzbx-380pfliiyJIZGpoqLXoooWmmzBo4QsK0Pj9rOohmGtI_9e334gPPy_NQA1wAMNqPIwF6HXNK3gn1thyDdW2sxQsp8Y2UX-qPJfhi4gePO_TMI17N4gucw7cAeM3y-eFlCOmL7zF2Ehxqf70W5WBXMlLTyaktkbp13PeuvCwSKO_4jA2hkaW4_RGDvkFUYak080Yf6QcrLOflVssiSTaxlcyKurPNji3dl-AWvwlrUkLEzH6JmdHhVmPugv1bu2Z55mETs5lb-GfxgeQmMSYtWsyNJd4Q-SvDbLbfC5jRKUEFJni3LasgfhUIteG94EU5ltDtd31xOgezRHzxToyptlPhRhMJGH_QABBBhQrcDF7epLvGeM1s0E7Zq_9uZcP1GG1g3bJ7M92YaoD9XSUj7j5DrmwKC2CiDnZ5hjDi14pvQDJLq2p-kp1ZbiU5Rv7R_v3oUi0Yt92-XsBKoncRjUQTEBgoFa6slf2RZ-pDGCLhu1ay82Dm13lxojZyqL6tbl6otykVAYZwLDD9obpquuSdBQBqvG4ceCiv9fz8Eo4C5M1xTZxqBnFc-a13QN5gF-tmFlPCLOf7OGL_hYdzwp8Z0QdU6qCOBhSN7BWWiwPmxFKGOUlh4SVtA5DqD4hp9-YjFrzwNxlMfLegh-UwPy_EkRxHw3UxFMmlxJckOeyLnymqzt7xutPn_QMHLE_DSJCbMmYCp8mSEx_TR-P1jwwNYdkBreN4NUz_2uDMC9FyAIIGcfRMPfU0gmLUUwDrNr0Dm5SWn2q--IsMi8MyiA3yWKnaz-SclXF5ooSmUJlzxTKo7HASX_v8PEXJ1ObsYJWWRiO5p8H3aOaLBpmU7PGZJIWi4dvZlEdMKyqw69U2JW4_gw4NOt6xsB16IKi9MxqKDFezJi-AdasekP268pKpKhPM2ebMpld4yiIwiWbmQumchnn0WgSEWt0ei0VG22xz0q3YEOo0HD8wFlBwLODrI4x_N1CFz5mFIfv4QcYu89UBfGr6YnpNAEhXtoB8loUdNTmWn7I1dzivWnGjTIwKSFjrDsKGReePEr6U5Hiz5NVcDuf5HvYZ-08vxpQzgJRCGG_UCpge1kSZqL3F0k8_2iy9QmbK4rQlX3cpnJXK9g85vS-9V0o4Bd5vdtvdOASXgvFHZPvA2XHXbKkBsBZTr4UGTg013MOSDBbZif8TGPo9iS-HJ3sYo1ZVSmVfZteiIPD9E5u4OdgQ4zuhWRNowcq-zvcbW_Nx7sWTIEFrGbz0INiW9ddHIPPElfZNMdu3zHKUfczqTkToF02na4mIJaCxkmrSLDfzrKMZu3qUAOnMc0kH_7iLL9YiJYljJQIaCzUUzjnkwQNd8Jq2jEb8TLuIu6GPu78NrkURhqJiSAs1yXvoMXsA7Yi31iyadq2xhm0N1j-zQT4QnSFeURyevsZZ2reKwE21IL92xc7ytCDPpDnqJD5RStyegDzPCYDVtyfiuGiNQ3AhDzjKOrPuNOk2yU2xSE_VkNr9uHS-HyDtGDq0OUW5ISjwypMTgyb8Nrc7w2zNqCbceQXf0aY1LGQlHpwAXNaoUAg9H7YeHHJI5raEkrZfWyzvzVJ3B_1jCtGQR35Ew8N0aY7kqTsbymyrk3Ng47B0w9KAYfu8QHgf7rEYWuAxBoDP_ohUBbbWxli456kk9ifmFDzg11BglGcno="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-88d799dc-45bc-4d6a-9d25-e435d20588a6",
+                        "name": "search_products",
+                        "response": {
+                          "text": "[DiscoverySpecialist] `search_products_tool` tool returned result: {\"primary_query\": \"comfortable jogging shoes\", \"status\": \"success\", \"products\": \"product_id,listing_id,product_title,product_price,product_description,vertical,average_rating,rating_count\\nSHOE_1,LSTTSHOE_1,Comfortable Shoe Model 1,1100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,5\\nSHOE_2,LSTTSHOE_2,Comfortable Shoe Model 2,1200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,10\\nSHOE_3,LSTTSHOE_3,Comfortable Shoe Model 3,1300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,15\\nSHOE_4,LSTTSHOE_4,Comfortable Shoe Model 4,1400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,20\\nSHOE_5,LSTTSHOE_5,Comfortable Shoe Model 5,1500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,25\\nSHOE_6,LSTTSHOE_6,Comfortable Shoe Model 6,1600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,30\\nSHOE_7,LSTTSHOE_7,Comfortable Shoe Model 7,1700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,35\\nSHOE_8,LSTTSHOE_8,Comfortable Shoe Model 8,1800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,40\\nSHOE_9,LSTTSHOE_9,Comfortable Shoe Model 9,1900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,45\\nSHOE_10,LSTTSHOE_10,Comfortable Shoe Model 10,2000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,50\\nSHOE_11,LSTTSHOE_11,Comfortable Shoe Model 11,2100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,55\\nSHOE_12,LSTTSHOE_12,Comfortable Shoe Model 12,2200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,60\\nSHOE_13,LSTTSHOE_13,Comfortable Shoe Model 13,2300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,65\\nSHOE_14,LSTTSHOE_14,Comfortable Shoe Model 14,2400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,70\\nSHOE_15,LSTTSHOE_15,Comfortable Shoe Model 15,2500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,75\\nSHOE_16,LSTTSHOE_16,Comfortable Shoe Model 16,2600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,80\\nSHOE_17,LSTTSHOE_17,Comfortable Shoe Model 17,2700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,85\\nSHOE_18,LSTTSHOE_18,Comfortable Shoe Model 18,2800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,90\\nSHOE_19,LSTTSHOE_19,Comfortable Shoe Model 19,2900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,95\\nSHOE_20,LSTTSHOE_20,Comfortable Shoe Model 20,3000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,100\\nSHOE_21,LSTTSHOE_21,Comfortable Shoe Model 21,3100,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.1,105\\nSHOE_22,LSTTSHOE_22,Comfortable Shoe Model 22,3200,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.2,110\\nSHOE_23,LSTTSHOE_23,Comfortable Shoe Model 23,3300,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.3,115\\nSHOE_24,LSTTSHOE_24,Comfortable Shoe Model 24,3400,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.4,120\\nSHOE_25,LSTTSHOE_25,Comfortable Shoe Model 25,3500,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.5,125\\nSHOE_26,LSTTSHOE_26,Comfortable Shoe Model 26,3600,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.6,130\\nSHOE_27,LSTTSHOE_27,Comfortable Shoe Model 27,3700,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.7,135\\nSHOE_28,LSTTSHOE_28,Comfortable Shoe Model 28,3800,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.8,140\\nSHOE_29,LSTTSHOE_29,Comfortable Shoe Model 29,3900,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.9,145\\nSHOE_30,LSTTSHOE_30,Comfortable Shoe Model 30,4000,Experience ultimate comfort with this highly rated shoe designed for daily use.,Footwear,4.0,150\\n\"}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1777734037.13216
+        },
+        {
+          "invocation_id": "e-8e3532a5-ca8b-4594-b065-e3bf3f85ef9c",
+          "user_content": {
+            "parts": [
+              {
+                "text": "cotton shirts"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Here are some cotton shirts for you!\n\n### Casual Cotton Shirts\nExplore comfortable and stylish options perfect for everyday wear.\n<PRODUCT_IDS>[\"SHTFNWGVTZUQVZEM\", \"SHTHEDC3Y2K85RDP\", \"SHTHHEDJHXFP5ZPW\", \"SHTHG76ZG8BMHGHU\", \"SHTGTDUFAAYHQGFT\"]</PRODUCT_IDS>\n\n### Formal Cotton Shirts\nDiscover crisp and smart shirts suitable for your office or special occasions.\n<PRODUCT_IDS>[\"SHTHCJW2HZBUJFND\", \"SHTGUXEUHGCXFUKE\", \"SHTH2HEQSQREVJBH\", \"SHTGZF49THPXZBFW\", \"SHTFDFTFGGAHWTUS\"]</PRODUCT_IDS>\n\nConsider the occasion and your preferred style (solids, checks, prints) when choosing.\nAre you looking for shirts in a specific color or pattern?\nWould you like to see options for women's cotton shirts?",
+                "thought_signature": "CqQcAY89a19x9aq0dxcluMKhFnAJIPo4Z7_bUsZAf4gPBn5tkSX5x25Vgh9tK0DRF-HzYdUSrjfUISkXaiTw1KhRTDzQ89rXs3D0WPW7bJrAIZu8Hgi3tXG2HTIZD3CHIjvEBMCbWO2Qx83myuP6AErOsKcoRpQVSkMyPM8-E73RTwQe2LXwCvVuakw4FeQzjeOOUsErJLxpi9XdLM8f2Vm8Z3S1YHWzhIVQDp9dcXC6r0-BqYB_CwPiWPBxTSTnnGKuoPBDaxBItkAZZppOL-1r383MtFPMu6atQ_e5aT-qTB9BcdE0FdNDEs1qM6k3QJR8lptnwitW3RmYn7BTeEKRSSCfgoiRMKewMGL8GrxCXdroCVfkitCRgWB20R_NKUgIlKpScDiEsbkbA0Rr728w6Eg7ZA_O7rSRF7-oHmUymsYtVkfrX6GDwiUy2R9uun5JfZ1C1xb-oQCXtBgq7yU_fGyIWskL_c-Lr7KBAOOP-YFkzlPTcMNTScNJyqzUoGl3RPQTJka5KRmEyh6XIadgLWS8bEZ7UwjH_vm9t9_sS--TW4dydTZDJ0wP8A3xOI0-BzFgV3nRs8v6QhKxC7G8_r2gU7rh80BiIt2ac8oVraRWko-CxHPgLd1jS2CbVuI91lgvR9C77TndSLIDeSHJGUyTsZBC35JCUZb3SsbJQHtKJapxNg-MlM7q2ruKx7UqthPH7TowSX0NxjNoVHDo-xgKlGFmnI69vNqzruz6s8dIyM0CrjMwKjc4yE4mUn8s1LfN-B-jG240x8EtGJlo3NvGBKqpvo9Obyo7r6Zd4sOvkQJJ0YCmdUf75nGFzL5G2-BicmD2LlaCIBS71Mxt-4h2wPwrA9Zm6gpZ-Xdo5Y-2UP3rPsbNWxZ64Qq_EFJnuctdDX6EISUmqWkmUjw1BraRS8tZYrp6mC2-i-qj5620J0WyKWjff9Ys5d2dfuDBQDWYdqKaO_5qmmfSc6FCuILr35GxGkcKcigZzvn2YEcVi9herdckZh2OzkE0X9wjx4BiYq-vkL5OBL8p4C5qJVF8KvfRp5giTLclFmRQm26mXamdyWmmz0q-wiZYD3t8Ebm4xNGPsMlgy52rGMZJ1VdVsNfFQgsksNns2j-h5eRUL9VbZcqeo7_i91adtu5HaDi9ivxttocsEkl7FntIQ1Ozcsi_V_N8MFH5Gd794K3O9NrcA0eT8NjcWsCdVQzmyny38uM354OWD9GUKvb0V-XiGmBltH4RKGCE9OHbC7aSB9b1vDfsHTLc6m4Yo0E5-XUwDKjpn739lpF08KD6TSLMelPGjvlp_6lQT0qGDD3JMHjgj4xzWW2wCuYJoU4-vDBM5REexhlpXPNLwkpOLa8FhbhjXe1qKd95m_jlut4WUDEQhmLH2F_Gx_wbWABrJdT9Zvl5c5BxEpu3sOLOpisd1_PL6DH4yS8jTyJrFtF26q3JiiJaJdGm7gbIQI-Vj5WqTsWrJlN3Vq2MI2DdCQRRDnj91ioJuiJ7HHZHaHnPM4MikGtbOSK-f_DJl8lJpiKqz6nLgQsSjnJ7R3TrmqZ1LeaGZPmL66du9h2J7LKLwPpTndcilHa3YXTyDiAutRlpDzke3yeQmYN2V8qi2TD_AKN8DEzNasPWkgD0P9UyrAUTXZbbZAQqJqmI4ORd8qMwF2xtohmCEB6antCQX6GEKB2dRRwH0-34030u2NU5ybwzzahZcEXGtgXl4s9jEw-jqRGlJYnJ38u8E7rTxZcwzuF3lHpRfzM-FEMdNvLR4mDd9JgnDVyJZkw_TH2rSRGiz_w9wqyMkRSOHJsx3l4FsoWcdZY1a_LT1FsIWnmtI8a4eW_0Y8kBh8flj-X3qviFnfxTr2k3htRhH5AXhqLz84EeT1j1yzruzTkyV71p4DYa_ugF6i33Ghto4kOTHbwYY5KY2IdHxUHMi_RV32hXw_471cCFN1m5_28qZPhbQECDcNGF9wCpkbF78oPvVtoVqHEIu7HshWjIp74JaJDLMgSSlu9zbLt-u9gXe0VOqAZr-DFVGhw2SEI2Pnm3_k0cVsxmWeA9mhzEcM0ubBJzeiAMJBXN_XzUPW_3zyXZ_kyLpQh3nyyKMYDj8-bRnlaWwcjs1G_8_F2psUOdBAbz56K8bQF--uquTq57IxrFr0ZfcA9iR63jnwbwaCvGMev4NprUu0QlPAeHATNLJmRMn3MJLrjGs-KUA26OIx42TaI8ZPOl7FrcIspvwgAib4U0gBdPnzBa5B4e3FLanLFT0Ma95VTjW9oHWZgq2wbSrifLH-g5lfJVTVcQwaMk8d_TxD2qrgMTvB23YYtLeyNXRSxEj8UJ-1THoy8rkIAJ0sOO9DwneEz7oYz9qnOniUTs70Hiirc4F1A4umpqA7Ul4e5-DNX3--treRvQV7W_O7JMwgHikMfhpesLQdzdLYKfC3R5rYrl40ptPtaYe2qWba2Pwcm0MbozXRlbDCGD_M8jeq7ulN3Pt_ueSXcqiF8PDogSbNByJlM_pL7r2BEh_h3f2LDYQ5mn_R0siKU_h9hEkEz4yXyUfeGpjpHnJS5vchdHFEECrtjpL1TkkcaFTTQCBSN6loMQ4MrEwfLNzsPH2kyfzvETHnXSHv2k6wTX8cLyguGB3SSBsw0Hpn3Xue-_fEkzoK1xDSVHfXpD4ep5_8XQfoaGIMKrYw1erKKOYH8kvgw03uRAR9NgkUy-kQy7rS-5my1ekyR6ixz3yVgqg6nHrWOhgmAxymXhfRCs9Rc8EKrnWp_Z5NmoHtCZyuuhOAhNn3qpZoIFAeWxvazk02GNsU6ZxIMboIvPcHaPxuDoJxLaJQ09maOtCla6p6CbMggWxHhu-ry8OrBSobsNaOzqY3HDp_ewGdPSXU7Bi3-dwvKcQgXayiNepDKe_hDg9jNRMPLqtepz6UqhT_40sDmvK1C-JMbA5muWClK9haKZIpzepdDTpOHXGI23vOpLukA5MlZ0aekgighitsI7UP0BlwfDGQYWrGUGMtgjB3QkeCYI_C6qkF0uxNLfX2AYoqQTtqZmN8LgRpQkxtqOMCUOwa4X3NST7duhJcHzSwEI43qKF2QFxXPI4qJhQrg0GZwtv-BXaqjihYOqhqz735T2kqEoxp6t9IgXtnpnAy2Oa8I7Y19cfG58Lcuy2KYTFXpbk7zgrn4aZQQ4Z9MThIJ6Vs0-Cca5qwrXJf7iJGSpLXz96J7lq1inWphuScyaLGTWEEUtkcEevcAzoNj09yIQLx80aBQFmRprI8mmVp0L0K5fuR4mY0IehXI0TOrtgBymJFdcCaTooLrocXzBZxlWrZHwQVbKQ5indDsdSzjyHM0GDjkzesoyJVf9b1ggsuhVRSp_ut8VfPoPjphzbccxhvzIrkVN7mAEGmoq52t53KQVK8FMI7TNUp4tYai-qzAiPMMdli6AFFhArAoGaiki5gwcvjRx4SseS968CxIHZigpyVFSUV5rrgCRWTHE25CtmP6H-jnbKSWF6vvlrRnVjYs--CRVTHGtgfFZMM6U1W4bDU6_T1_E_1e0HMn9ai7o4s6cMXR33cKblyt9woXksAu4qQyChNnb7NI6gnOoCsU_yoqYV1OdxkquWmx2QbcpKelBbg4eTqr-NW-VadIjPxo3knI9_vKulsFUQHu4-5vlYWOntwm9tdRSHLFHiNVSq9qXUnv2jsqingitHaaQvZu3E1lbif9oDH42NMfJHRblzzbpLfjvk53-pm-1wptQtmJXFfHmkDYdKSLYXz69lCKqLNNRtkA4cYo39HMoG7-J7DptJn31wVupQlcRDClc_foaQqCZ6LgDVMw2HWp7ZtTFMOwYg5URfg72s1p88U3GgkI4ArBLBdlu5Hg4RXA0euReeravLl8dN1BYYvphSUpN6aXJpJm9Nf0f5gPszJ1yPxlHlyLLUhrDrZ2mtF2Iide97tGRvN4dunxDJbukh-whbv2Im6lnktLIRDWCSgv79XU5V2SVRX5Zo1u3nqBaj7_2IBsX7B1-GkLg4aTvmrypkHX-J4gqv9O9b0kQP2YUmtvIFQEh1ssgcRU_4OMdbROoT-NPU66maDDSZF5OSpHPRGGeog-EPUQy-CG2dSW5YHkyR5MQlurzlmde0BPFVHhZk6IL0Jalh-nZ2c96BlWzD214P_jJtwh8m-jjRVOkPy0UIeJm4_n3nZGHDKATRpSrKVfYaO0o-P6Cm7o_qQsfjJBUv2SXEGHYaZi0rMkWXyyuQrL1t-uBfsgfBid7WdCQH26Jm_HLGJhRM7YQVrBg8d4-QC45r3dGegdVgA-XNisEcSfa2Se-iwQc-dV3cyjoFPQ4dpYdx6wyqszwDLBDOwiMigAd59b2X-8tLbFhpeVrT-FFtTGKaSR6DZklWbmcO4d7hEODDDKPB3BjTUyd3DvDBQBNtFv6KLRx74IPQTTEXsiLgLhptVa_kU7LEs9HfVHBnYu78efemEmKu02lSWy9iQrZIbUFt0eLOvh7bEhrMdvc8ngjMXo2bLKxKqlqK5MOufWkHqpHIbGS85-cHrOCSCHdlDhFeg5ntM8t0owGzWCQKcDjAghf__tuz87ORszkOKYIn-F51ZjSCBOn5im12FpaAvflU9n7ZAm3EYJYaFugPoKmdPb9SR25kEbZ0DoKu3qC8fYs95yYSJt2MH_r44qrqwwd4VqTb76BMPgDoiKLUj1hlCg01v6sCUspY6KjRB0y5KJP2d-OOXkhVCHRSQ37m-LI5Q-r00G9fNJsYaPEywOQ0xEg45zO385Tv5C7KLfbxJSaWOkm9kTPy-ENM0B_7axY3MGixQbRiufiMRxmgyM-N_Q="
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-323a73af-ae8e-41ed-a0c1-cf7a1528a1a9",
+                        "args": {
+                          "max_price": 3000,
+                          "primary_query": "cotton shirts",
+                          "top_n": 25,
+                          "queries": [
+                            "men's cotton shirts",
+                            "women's cotton shirts",
+                            "casual cotton shirts",
+                            "formal cotton shirts"
+                          ],
+                          "min_price": 1000
+                        },
+                        "name": "search_products"
+                      },
+                      "thought_signature": "CosOAY89a1_J6Jicm-4PpcSbBMDFl6buQkI_indna5EbMmGh_cWg-6CDM0rJFw93D0qltFsbVVWZn74kgcqD0_de0ahzYur8Qu0knQWbeSdGrtq-w4JsMcIHnVk7CAAkn1q41Gvq94haO-lez8fn5zu3EcPXgwq5-k1Uznu6I0HHTPvSQ2wy4Aye1-P8H1ms42H8k0UE-UHxhiL-UxrYnYq7mLBHcStqtjathQPldY7jxuwvV7_TVvL_NX1Ns3XoPtemeYp3nwFndnF2wNgQmq_gMvsS6i5ivvrg_Xl2x6swsZf0YT5jVsKJahoKQL-5v4L7W2Bh11tBY9SvCeIyMgTrjbTF4nv6XZsPsMaqBUcFIaXgXhr46MywQcJatOQHzNbzZVI5YvhnTKURsAHn2Vwmb10q91AzIa4pzGnIokAWXkPaGSXFHB8lCF7OJTnVE_bOuhMlxpGALPXim_F0qyJGou5ycLD9Nd_DHMPDDXE62_zayoW2F7kJmQ3s1xKmDxU8_3CRBHiheCePKeGQvlfqZKdxmZkJRuQR39wypLcJlvmxHV0_5SDphjZxLaHOyrzhYZjJGQioROSiJoNqGQJGZlBaHTEanCcIdWRWWNcc56V2ytT0DHgT0up7a1DcGOgkYajzGYT4-LGkJo7izTm5iGvZQysmxPGTXW722AY2I4OIo-oCCJ6h7KlWnCQE1VkwKVDgZhmCHFfbrUpOXfp-4D_xGzzRkpxpL1oh0oKQX_qlfDrqGfRQLoW0neqRWO7Xf2orDAMKkzHQXmaIVRF79YKW1Hht52TdwC-pRaF3IQ7dxVnyeeMuMeL94FYwZKa9yQnYzj7M8223vwrgPLs4KmRuJPP8fML0reNr5aECFiXjBYn7z7WCVDgIqrDlmIPHOrknS1lCEW-6reOQLlCJteUawXTvTLVPFWT-KK-ZRY2LUcy2KJiG05HPLZyByouyvq56WPDIuQ3BgiybOZwLNNlpJVtV1nTR3cxG2GoG12Tg7BvGHx_QUS6pnXTxfEf-3X0S2RC7_hJIWgjqByIN23vBVYkrHfzCS0JtR7wWxtq1IAfEM3zzWNR2ZgLrOe4Zo_lB2Sn3pX8y6bxSM2nI7ihPg_SjX3lHjKuPs5Et0-EIA3oEtR5fiVt7t5W0elAauISxjllQ72LK4zFQ_88ZuyaQRf3Bxfroh-NrzU4NM3z4tZ2U3dX8p4rxnq3aMpdu27DRk-gc9fSRRhs2asHl8HA5ZLS1OMPtxAuT5mSPV9kmLCqHzlCeHpEo-YtD4eM-hfVafcekkfLcBK5VkMJ5Ha5fmi4Lcos8j4Do1y0gy0eBtmV-SSTRCfq-gtagxoSUHd2h-UbiZ9rOvZUQIWdZn0VjmshT1zEjGKs4pDhFDbu30RLy9k-RvabqDease3WOnCkU5fEsT4oY-4igQ_AA13TpKuetxZEuo9H17TKJHMbMeMGAnR1SdJ0jL1WPquahZDLV9TAW6aNPnuKGCR0ydnkbCQExwO90LrxUlFJeB5UdmatVdU8gthTdQ_rdMl-0h6tcg3NdLNzbGcILqaKfo4jzk2VQ5Lhl3apCohnNuZBjoJ0qUfvroOKuSHNRkPVcsLwb4yEKfVKAotYwdpEfAXM6VNyrLQlfF97HXtbZ6tBDpzeQMupdQZKcpyOdHZOneZBoh4cE7C4ppnQNFx-5dP7rcipd5uQ3gqh08ndHiJoG2P2owVo0xUfSD85SusNllneSdeji84245GLhVS1b5fl8_ATE9AGaQxACKi5OvWJQxYsFP1IhFDGCjPiCmO8q6JzX59t9ZodeWtYIH59saU9oJmLIV6SR4DsewnvC8Tq3kFi4y4T3N-POdV4BZ659uV27kVeY4xSgSy7SJW4t9IIbsbso_CrRzIfwNRJPp0N3xncJxPr25lcBNhxNb-g4X0x6JkxucCS-FzLM-iS3nE5ySUaDrbK8TTJ5vKAitCRSYHhnafesC4BkjFaZpgxYyvr3nCMdGmeDKsgzDR1tO2LE84OX1W09ck4KophFFNB2MAVyLX-TAHluMcPiy56n3WV-Q4hY0-SVqalH8pLJFnbkT8NwEa-mMrQky0SORkMpFA3GTo9HFwn0xbEe0NF2ssYnfCEb-FU_gTe69W2GCn78v4UHrYWIlzORT5TymJSeWcaNdjJ_MtgsgZomNgeNs36mhQVZFIk9sVEOYdg-VuV3zIE5qh44cvHYlTig6STHzyZBn2-WjJIw47rnmgnc2dcMs0iCwG-1wnyrGEkwOCf57z9XOuqj-PxPh-vifyIgoMJS6s-KP1HzeNArJMrGMkMFbZ8ne0Qvb6Ll_gshFb7w9POA1p_GL-wvB-u4vJeaYRlNVsBeORlVMChZ_Buyu1Gh_jv_G-mOHleQdEKN4Bb4qE4spgILvLir"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "discovery_specialist_agent",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-323a73af-ae8e-41ed-a0c1-cf7a1528a1a9",
+                        "name": "search_products",
+                        "response": {
+                          "text": "[DiscoverySpecialist] `search_products_tool` tool returned result: {\"primary_query\": \"cotton shirts\", \"status\": \"success\", \"products\": \"product_id,listing_id,product_title,product_price,product_description,vertical,average_rating,rating_count\\nSHTFNWGVTZUQVZEM,LSTSHTFNWGVTZUQVZEM8RGLRY,METRONAUT by Flipkart Men Checkered Casual Multicolor Shirt,1260,,MensCasualShirt,4.1,637\\nSHTHEDC3Y2K85RDP,LSTSHTHEDC3Y2K85RDPHNJWSD,FLYING MACHINE Men Checkered Casual Blue Shirt,1139,,MensCasualShirt,4.0,69\\nSHTHCJW2HZBUJFND,LSTSHTHCJW2HZBUJFNDOUHYBT,V DOT BY VAN HEUSEN Men Solid Formal Light Blue Shirt,1124,,MensFormalShirt,4.0,5\\nSHTGUXEUHGCXFUKE,LSTSHTGUXEUHGCXFUKEJAFIMS,PETER ENGLAND Men Solid Formal Yellow Shirt,1494,,MensFormalShirt,4.1,93\\nSHTHHEDJHXFP5ZPW,LSTSHTHHEDJHXFP5ZPWKZXSHR,Urbano Plus Men Self Design Casual Red Shirt,1199,,MensCasualShirt,5.0,6\\nSHTH2HEQSQREVJBH,LSTSHTH2HEQSQREVJBHTC7TYU,Arrow Newyork Men Solid Formal Blue Shirt,1619,,MensFormalShirt,3.0,6\\nSHTHG76ZG8BMHGHU,LSTSHTHG76ZG8BMHGHUFCZMTQ,THE BEAR HOUSE Men Solid Casual Pink Shirt,1047,,MensCasualShirt,4.5,41\\nSHTGTDUFAAYHQGFT,LSTSHTGTDUFAAYHQGFTEJP9MZ,VAN HEUSEN Men Solid Casual Blue Shirt,1356,,MensCasualShirt,4.7,9\\nSHTGKNBKPZ8YUHPZ,LSTSHTGKNBKPZ8YUHPZWWTW3O,ARROW Men Printed Casual Purple Shirt,2498,,MensCasualShirt,4.4,30\\nSHTGZF49THPXZBFW,LSTSHTGZF49THPXZBFW5JOGTI,Arrow Newyork Men Self Design Formal Beige Shirt,1125,,MensFormalShirt,3.6,19\\nSHTHD5YKAFBZHVHH,LSTSHTHD5YKAFBZHVHHSG4SVC,NAUTICA Men Checkered Casual Multicolor Shirt,1431,,MensCasualShirt,4.1,12\\nSHTHAUJ8JCFZXP2F,LSTSHTHAUJ8JCFZXP2FDVIR60,United Colors of Benetton Men Striped Casual Multicolor Shirt,1224,,MensCasualShirt,5.0,3\\nSHTHDWP8GBZNHGPE,LSTSHTHDWP8GBZNHGPECFLDUL,CRIMSOUNE CLUB Men Checkered Casual Purple Shirt,1399,,MensCasualShirt,0.0,0\\nSHTFDFTFGGAHWTUS,LSTSHTFDFTFGGAHWTUSUAMN2G,VAN HEUSEN Men Solid Formal Blue Shirt,1057,,MensFormalShirt,4.1,25\\nSHTGVBURB3NP4PGY,LSTSHTGVBURB3NP4PGYRAQWCQ,RARE RABBIT Men Printed Casual Green Shirt,1484,,MensCasualShirt,3.9,40\\nSHTFNWGVTZUQVZEM_2,LSTSHTFNWGVTZUQVZEM8RGLRY_2,METRONAUT by Flipkart Men Checkered Casual Multicolor Shirt 2,1260,,MensCasualShirt,4.1,637\\nSHTHEDC3Y2K85RDP_2,LSTSHTHEDC3Y2K85RDPHNJWSD_2,FLYING MACHINE Men Checkered Casual Blue Shirt 2,1139,,MensCasualShirt,4.0,69\\nSHTHCJW2HZBUJFND_2,LSTSHTHCJW2HZBUJFNDOUHYBT_2,V DOT BY VAN HEUSEN Men Solid Formal Light Blue Shirt 2,1124,,MensFormalShirt,4.0,5\\nSHTGUXEUHGCXFUKE_2,LSTSHTGUXEUHGCXFUKEJAFIMS_2,PETER ENGLAND Men Solid Formal Yellow Shirt 2,1494,,MensFormalShirt,4.1,93\\nSHTHHEDJHXFP5ZPW_2,LSTSHTHHEDJHXFP5ZPWKZXSHR_2,Urbano Plus Men Self Design Casual Red Shirt 2,1199,,MensCasualShirt,5.0,6\\nSHTH2HEQSQREVJBH_2,LSTSHTH2HEQSQREVJBHTC7TYU_2,Arrow Newyork Men Solid Formal Blue Shirt 2,1619,,MensFormalShirt,3.0,6\\nSHTHG76ZG8BMHGHU_2,LSTSHTHG76ZG8BMHGHUFCZMTQ_2,THE BEAR HOUSE Men Solid Casual Pink Shirt 2,1047,,MensCasualShirt,4.5,41\\nSHTGTDUFAAYHQGFT_2,LSTSHTGTDUFAAYHQGFTEJP9MZ_2,VAN HEUSEN Men Solid Casual Blue Shirt 2,1356,,MensCasualShirt,4.7,9\\nSHTGKNBKPZ8YUHPZ_2,LSTSHTGKNBKPZ8YUHPZWWTW3O_2,ARROW Men Printed Casual Purple Shirt 2,2498,,MensCasualShirt,4.4,30\\nSHTGZF49THPXZBFW_2,LSTSHTGZF49THPXZBFW5JOGTI_2,Arrow Newyork Men Self Design Formal Beige Shirt 2,1125,,MensFormalShirt,3.6,19\\nSHTHD5YKAFBZHVHH_2,LSTSHTHD5YKAFBZHVHHSG4SVC_2,NAUTICA Men Checkered Casual Multicolor Shirt 2,1431,,MensCasualShirt,4.1,12\\nSHTHAUJ8JCFZXP2F_2,LSTSHTHAUJ8JCFZXP2FDVIR60_2,United Colors of Benetton Men Striped Casual Multicolor Shirt 2,1224,,MensCasualShirt,5.0,3\\nSHTHDWP8GBZNHGPE_2,LSTSHTHDWP8GBZNHGPECFLDUL_2,CRIMSOUNE CLUB Men Checkered Casual Purple Shirt 2,1399,,MensCasualShirt,0.0,0\\nSHTFDFTFGGAHWTUS_2,LSTSHTFDFTFGGAHWTUSUAMN2G_2,VAN HEUSEN Men Solid Formal Blue Shirt 2,1057,,MensFormalShirt,4.1,25\\nSHTGVBURB3NP4PGY_2,LSTSHTGVBURB3NP4PGYRAQWCQ,RARE RABBIT Men Printed Casual Green Shirt 2,1484,,MensCasualShirt,3.9,40\\n\"}"
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1777734077.434767
+        }
+      ],
+      "session_input": {
+        "app_name": "fk_agent_python",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1777734155.451211
+    }
+  ],
+  "creation_timestamp": 1777734150.5095701
+}
